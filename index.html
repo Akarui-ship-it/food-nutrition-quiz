@@ -1,0 +1,5673 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>食品营养学本地题库</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #f0f2f5;
+            min-height: 100vh;
+            color: #222;
+        }
+        div.topic {
+            font-size: 16px;
+            margin: 1px 1px 1px 200px;
+            border: none;
+            border-bottom: 1px solid #e0e0e0;
+            word-break: break-word;
+            background: #ffffff;
+        }
+        button.choice {
+            margin: 4px 0;
+            padding: 10px 18px;
+            font-size: 15px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            transition: background 0.12s;
+            display: block;
+            width: 100%;
+            text-align: left;
+            color: #333;
+        }
+        button.choice:hover {
+            background: #f4f4f5;
+        }
+        div.single_title {
+            font-size: 16px;
+            padding: 12px 18px 8px;
+            border-bottom: 1px solid #f0f0f0;
+            color: #222;
+        }
+        span.title_list {
+            margin: 0;
+            width: 188px;
+            float: left;
+            background: #ffffff;
+            height: 100vh;
+            padding: 16px 10px;
+            position: fixed;
+            border-right: 1px solid #e0e0e0;
+        }
+        span.title_list a {
+            color: #707579;
+            text-decoration: none;
+            font-size: 15px;
+            display: block;
+            padding: 9px 12px;
+            border-radius: 6px;
+            margin: 1px 0;
+            transition: none;
+        }
+        span.title_list a:hover {
+            background: #f4f4f5;
+            color: #222;
+        }
+        div.chapter {
+            background: #ffffff;
+            margin: 1px 1px 1px 200px;
+            text-align: center;
+            font-size: 28px;
+            color: #2AABEE;
+            padding: 18px 0 8px;
+            border-bottom: 1px solid #e0e0e0;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+        div.selection {
+            padding: 4px 0 8px;
+        }
+        div.choice {
+            width: auto;
+            word-break: break-word;
+            white-space: pre-line;
+            margin: 0 18px;
+            padding: 6px 0 14px 0;
+            color: #555;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        button.but {
+            background: transparent;
+            color: #2AABEE;
+            margin: 6px 16px;
+            border: none;
+            padding: 6px 14px;
+            font-size: 13px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.12s;
+        }
+        button.but:hover {
+            background: #e8f4fd;
+        }
+        .warning-badge {
+            display: inline-block;
+            background: #fff3cd;
+            color: #856404;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-left: 8px;
+            border: 1px solid #ffc107;
+        }
+        span.choice {
+            color: #2AABEE;
+            margin-right: 4px;
+        }
+        .sidebar-title {
+            font-size: 18px;
+            text-align: center;
+            color: #222;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0f0f0;
+            font-weight: 600;
+        }
+        .sidebar-notes {
+            position: absolute;
+            bottom: 18px;
+            left: 10px;
+            right: 10px;
+            font-size: 12px;
+            color: #aaa;
+            line-height: 1.5;
+        }
+        .sidebar-notes p { margin: 2px 0; font-size: 10px; }
+        .sidebar-notes .author {
+            font-size: 11px;
+            color: #707579;
+            margin-top: 6px;
+            padding-top: 6px;
+            border-top: 1px solid #f0f0f0;
+        }
+    </style>
+    <script>
+        function isTrue(choice,answer){
+            if (choice!=answer){
+                var False=document.getElementById(choice)
+                False.style.backgroundColor='#ff8888'
+            }
+            var right=document.getElementById(answer)
+            if(right) right.style.backgroundColor='#88ff88'
+        }
+        function exhibit(thisButton,blockId){
+            var element=document.getElementById(blockId)
+            if(element.style.display=='none'){
+                element.style.display='block'
+                document.getElementById(thisButton).innerHTML="收起答案"
+            }else{
+                element.style.display='none'
+                document.getElementById(thisButton).innerHTML="显示答案"
+            }
+        }
+    </script>
+</head>
+<body>
+<span class="title_list">
+    <div class="sidebar-title">章节目录</div>
+    <a href="#chapter0">名词解释</a>
+    <a href="#chapter1">填空题</a>
+    <a href="#chapter2">单项选择题</a>
+    <a href="#chapter3">问答题</a>
+    <div class="sidebar-notes">
+        注意事项
+        <p>1. 使用电脑浏览器打开</p>
+        <p>2. 章节目录可点击跳转</p>
+        <p>3. 单选题点击选项：正确变绿，错误变红</p>
+        <p>4. 名词解释/填空/问答点击显示答案</p>
+        <p>5. 第143题原题库答案有误，已标注</p>
+        <p style="font-size:10px;margin-top:6px;">2026-11-28 · 基于食品营养学试题库（带答案）.pdf</p>
+        <p class="author">源代码作者：Akarui</p>
+    </div>
+</span>
+
+<div class="chapter" id="chapter0">名词解释</div>
+<div class="topic">
+<div class="single_title">1. 营养</div>
+<div class="selection">
+<button class="but" id="btn_0" onclick="exhibit(this.id,'ans_0')">显示答案</button>
+<div class="choice" id="ans_0" style="display:none;">是指人体吸收、利用食物或营养物质的过程，也是人类通过摄取食物以满足机体生理需要的生物学过程，通过该过程维持生长发育、组织更新和良好的健康状况。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">2. 营养素</div>
+<div class="selection">
+<button class="but" id="btn_1" onclick="exhibit(this.id,'ans_1')">显示答案</button>
+<div class="choice" id="ans_1" style="display:none;">是指食物中可给人体提供能量、机体构成成分和组织修复以及生理调节功能的化学成分，是保证人体健康的物质基础，人类为了维持正常的生理功能和满足劳动及工作的需要，必须从食物中获取这类物质。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">3. 营养学</div>
+<div class="selection">
+<button class="but" id="btn_2" onclick="exhibit(this.id,'ans_2')">显示答案</button>
+<div class="choice" id="ans_2" style="display:none;">是研究人体营养规律及其改善措施的科学，具体是研究膳食、营养与人体健康关系的科学，探索营养与食物、机体之间的相互作用及规律。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">4. 能量系数</div>
+<div class="selection">
+<button class="but" id="btn_3" onclick="exhibit(this.id,'ans_3')">显示答案</button>
+<div class="choice" id="ans_3" style="display:none;">每克产能营养素在体内氧化实际产生可利用的能量值，其中碳水化合物为16.7kJ（4kcal），蛋白质为16.7kJ（4kcal），脂肪为37.7kJ（9kcal）。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">5. 基础代谢</div>
+<div class="selection">
+<button class="but" id="btn_4" onclick="exhibit(this.id,'ans_4')">显示答案</button>
+<div class="choice" id="ans_4" style="display:none;">人体在适宜的气温（18℃~25℃）环境中，处于空腹（一般禁食后12小时）、清醒而安静状态下，维持最基本的生命活动所需的能量，即维持体温、脉搏、呼吸、各器官组织和细胞基本功能所需要的最低能量消耗。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">6. 基础代谢率</div>
+<div class="selection">
+<button class="but" id="btn_5" onclick="exhibit(this.id,'ans_5')">显示答案</button>
+<div class="choice" id="ans_5" style="display:none;">单位时间内，人体每平方米体表面积所消耗的基础代谢能量，是反映基础代谢水平的指标，其高低受年龄、性别、身体组成、内分泌等多种因素影响。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">7. 食物的特殊动力作用</div>
+<div class="selection">
+<button class="but" id="btn_6" onclick="exhibit(this.id,'ans_6')">显示答案</button>
+<div class="choice" id="ans_6" style="display:none;">又称食物热效应，是指人体在摄食过程中，由于要对食物中营养素进行消化、吸收、代谢转化等，需要额外消耗能量，同时引起体温升高和散发能量的现象。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">8. 血糖生成指数</div>
+<div class="selection">
+<button class="but" id="btn_7" onclick="exhibit(this.id,'ans_7')">显示答案</button>
+<div class="choice" id="ans_7" style="display:none;">是指分别摄入含50g碳水化合物的试验食物与等量葡萄糖，在一定时间内体内血糖曲线下面积的百分比值，用于衡量食物对餐后血糖影响的程度。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">9. 膳食纤维</div>
+<div class="selection">
+<button class="but" id="btn_8" onclick="exhibit(this.id,'ans_8')">显示答案</button>
+<div class="choice" id="ans_8" style="display:none;">为植物可食部分或碳水化合物类似物，其不能在人类小肠消化和吸收，可部分或完全在结肠内发酵，包括纤维素、半纤维素、果胶、木质素等，根据溶解性可分为可溶性和非可溶性两类。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">10. 节约蛋白质作用</div>
+<div class="selection">
+<button class="but" id="btn_9" onclick="exhibit(this.id,'ans_9')">显示答案</button>
+<div class="choice" id="ans_9" style="display:none;">当摄入足够的碳水化合物时，可以防止体内和膳食中的蛋白质转变为葡萄糖，使氮在体内的储备增加，有利于氨基酸的活化与蛋白质合成，避免蛋白质被作为能量物质消耗的作用。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">11. 必需氨基酸</div>
+<div class="selection">
+<button class="but" id="btn_10" onclick="exhibit(this.id,'ans_10')">显示答案</button>
+<div class="choice" id="ans_10" style="display:none;">指人体不能合成或合成的速度不能满足机体需要，必须由食物蛋白质供给的氨基酸，成人共有8种：亮氨酸、异亮氨酸、缬氨酸、苯丙氨酸、赖氨酸、色氨酸、苏氨酸、蛋氨酸，婴幼儿还包括组氨酸。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">12. 限制性氨基酸</div>
+<div class="selection">
+<button class="but" id="btn_11" onclick="exhibit(this.id,'ans_11')">显示答案</button>
+<div class="choice" id="ans_11" style="display:none;">食物蛋白质中一种或几种必需氨基酸含量相对较低，导致其它的必需氨基酸在体内不能被充分利用而浪费，造成其蛋白质营养价值降低，这些含量相对较低的必需氨基酸称为限制性氨基酸，其中含量最低的称为第一限制氨基酸。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">13. 氨基酸模式</div>
+<div class="selection">
+<button class="but" id="btn_12" onclick="exhibit(this.id,'ans_12')">显示答案</button>
+<div class="choice" id="ans_12" style="display:none;">就是蛋白质中各种必需氨基酸的构成比例，即某种蛋白质中各种必需氨基酸的相互比值，可用于评价食物蛋白质的营养价值，与人体的需要越接近，营养价值越高。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">14. 蛋白质净利用率(NPU)</div>
+<div class="selection">
+<button class="but" id="btn_13" onclick="exhibit(this.id,'ans_13')">显示答案</button>
+<div class="choice" id="ans_13" style="display:none;">是反映食物蛋白质实际被利用程度的指标，是机体氮贮留量与氮食入量的比值，等于生物价与消化率的乘积，即NPU = 氮贮留量 / 氮食入量 = 生物价 × 消化率，可更全面地反映蛋白质的利用情况。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">15. 蛋白质功效比值</div>
+<div class="selection">
+<button class="but" id="btn_14" onclick="exhibit(this.id,'ans_14')">显示答案</button>
+<div class="choice" id="ans_14" style="display:none;">是指受试动物体重增加量与摄入的受试蛋白质的比值，即PER = 动物体重增加(g) / 摄入的食物蛋白质(g)，常用于婴幼儿食品中蛋白质营养价值的评价，反映蛋白质被用于生长的效率。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">16. 蛋白质生物价</div>
+<div class="selection">
+<button class="but" id="btn_15" onclick="exhibit(this.id,'ans_15')">显示答案</button>
+<div class="choice" id="ans_15" style="display:none;">是反映食物蛋白质吸收后被机体利用程度的指标，计算公式为：BV = 氮贮留量 / 氮吸收量 × 100，生物价越高，表明蛋白质被机体利用的程度越高，最大值为100。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">17. 氨基酸评分</div>
+<div class="selection">
+<button class="but" id="btn_16" onclick="exhibit(this.id,'ans_16')">显示答案</button>
+<div class="choice" id="ans_16" style="display:none;">也叫蛋白质化学评分，是指受试蛋白质中第一限制氨基酸的得分，即1g受试蛋白质中该氨基酸的毫克数，与参考蛋白质中该氨基酸的毫克数的比值，用于反映食物蛋白质的氨基酸组成与参考蛋白的符合程度。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">18. 必要的氮损失(ONL)</div>
+<div class="selection">
+<button class="but" id="btn_17" onclick="exhibit(this.id,'ans_17')">显示答案</button>
+<div class="choice" id="ans_17" style="display:none;">机体每天由于皮肤、毛发和粘膜的脱落、排尿、妇女月经期的失血及肠道菌体死亡排出等，不可避免的氮消耗，即使在完全不摄入蛋白质的情况下，机体也会排出约20g以上的蛋白质对应的氮，这部分氮损失称为必要的氮损失。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">19. 蛋白质互补作用</div>
+<div class="selection">
+<button class="but" id="btn_18" onclick="exhibit(this.id,'ans_18')">显示答案</button>
+<div class="choice" id="ans_18" style="display:none;">两种或两种以上食物蛋白质混合食用时，其中所含有的必需氨基酸就可相互配合，取长补短，使必需氨基酸的比值更接近人体需要的氨基酸模式，从而提高了蛋白质的生物价，这种作用称为蛋白质的互补作用。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">20. 必需脂肪酸</div>
+<div class="selection">
+<button class="but" id="btn_19" onclick="exhibit(this.id,'ans_19')">显示答案</button>
+<div class="choice" id="ans_19" style="display:none;">是指人体不可缺少而自身又不能合成，必须通过食物供给的脂肪酸，包括亚油酸和α-亚麻酸，它们是合成前列腺素等生物活性物质的前体，对人体有重要的生理功能。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">21. 视黄醇当量</div>
+<div class="selection">
+<button class="but" id="btn_20" onclick="exhibit(this.id,'ans_20')">显示答案</button>
+<div class="choice" id="ans_20" style="display:none;">是指包括视黄醇和β-胡萝卜素在内的具有维生素A活性的物质，相当于视黄醇的量，用于统一衡量食物中维生素A的总含量，计算公式为：视黄醇当量(μg)= 视黄醇(μg) + β-胡萝卜素(μg)/6。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">22. 维生素负荷试验</div>
+<div class="selection">
+<button class="but" id="btn_21" onclick="exhibit(this.id,'ans_21')">显示答案</button>
+<div class="choice" id="ans_21" style="display:none;">是评价水溶性维生素营养状况的一种试验方法，通过给受试者口服一定剂量的待测维生素，然后测定一定时间内尿中该维生素或其代谢产物的排出量，以此判断机体的维生素营养水平，若排出量低则提示缺乏。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">23. 食品营养价值</div>
+<div class="selection">
+<button class="but" id="btn_22" onclick="exhibit(this.id,'ans_22')">显示答案</button>
+<div class="choice" id="ans_22" style="display:none;">是指在特定食品中的营养素及其质和量的关系，即食物中营养素及能量满足人体需要的程度，取决于食物中营养素的种类、含量、比例、消化吸收利用率等多个方面。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">24. 营养素的生物利用率</div>
+<div class="selection">
+<button class="but" id="btn_23" onclick="exhibit(this.id,'ans_23')">显示答案</button>
+<div class="choice" id="ans_23" style="display:none;">是指食品中所含的营养素能够在多大程度上真正在人体代谢中被利用，其影响因素包括食品的消化率、营养素的存在形式、与其他食物成分的共存状态、人体的营养状况等。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">25. 营养质量指数(INQ)</div>
+<div class="selection">
+<button class="but" id="btn_24" onclick="exhibit(this.id,'ans_24')">显示答案</button>
+<div class="choice" id="ans_24" style="display:none;">为营养素密度与热能密度之比，即某食物中某营养素满足人体需要的程度与其能量满足人体需要的程度的比值，INQ&gt;1时表示该食物该营养素的营养价值高，INQ&lt;1时则表示该营养素在该食物中营养价值较低，长期食用该食物易发生该营养素的不足。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">26. 营养素密度</div>
+<div class="selection">
+<button class="but" id="btn_25" onclick="exhibit(this.id,'ans_25')">显示答案</button>
+<div class="choice" id="ans_25" style="display:none;">食品中以单位热量为基础所含重要营养素（维生素、矿物质、蛋白质）的浓度，用于衡量食物中营养素的相对含量，反映食物的营养质量。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">27. 社区营养</div>
+<div class="selection">
+<button class="but" id="btn_26" onclick="exhibit(this.id,'ans_26')">显示答案</button>
+<div class="choice" id="ans_26" style="display:none;">是指从社会角度研究人类营养问题，运用营养科学的理论、技术及社会性措施，研究和解决社区人群的营养问题，改善人群的营养状况，提高人群的健康水平。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">28. 膳食结构</div>
+<div class="selection">
+<button class="but" id="btn_27" onclick="exhibit(this.id,'ans_27')">显示答案</button>
+<div class="choice" id="ans_27" style="display:none;">是指人群消费的食物种类及数量的相对组成，反映了人们的饮食习惯、生活水平以及地区的食物供应情况，合理的膳食结构是保证人群营养健康的基础。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">29. 膳食指南</div>
+<div class="selection">
+<button class="but" id="btn_28" onclick="exhibit(this.id,'ans_28')">显示答案</button>
+<div class="choice" id="ans_28" style="display:none;">是针对各国各地具体存在的问题而提出的一个通俗易懂、简明扼要的合理膳食的基本原则，用以引导居民合理消费食物，改善人群的膳食结构，提高健康水平。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">30. 营养强化剂</div>
+<div class="selection">
+<button class="but" id="btn_29" onclick="exhibit(this.id,'ans_29')">显示答案</button>
+<div class="choice" id="ans_29" style="display:none;">是指为增强食品营养成分而加入食品中的天然的或者人工合成的，属于天然营养素范围的食品添加剂，用于提高食品的营养价值，弥补膳食中营养素的不足。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">31. 预包装食品</div>
+<div class="selection">
+<button class="but" id="btn_30" onclick="exhibit(this.id,'ans_30')">显示答案</button>
+<div class="choice" id="ans_30" style="display:none;">是指预先定量包装或者制作在包装材料和容器中的食品，包括预先定量包装以及预先定量制作在包装材质和容器中并且在一定量限范围内具有统一的质量或体积标识的食品。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">32. 营养成分表</div>
+<div class="selection">
+<button class="but" id="btn_31" onclick="exhibit(this.id,'ans_31')">显示答案</button>
+<div class="choice" id="ans_31" style="display:none;">是预包装食品标签上向消费者提供食品营养信息和特性的说明，包括核心营养素的含量、其占营养素参考值（NRV）的百分比等，是营养标签的核心内容。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">33. NRV(营养素参考值)</div>
+<div class="selection">
+<button class="but" id="btn_32" onclick="exhibit(this.id,'ans_32')">显示答案</button>
+<div class="choice" id="ans_32" style="display:none;">是专用于食品营养标签的，依据中国居民膳食营养素参考摄入量，为正常体重的健康成年人设定的能量和营养素的参考摄入量，用于比较食品营养成分含量的多少，是消费者选择食品时的一种营养参照尺度。</div>
+</div>
+</div>
+<div class="chapter" id="chapter1">填空题</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">1. 牛奶中蛋白质组成以___为主，碳水化合物主要是___，而矿物质以___为高，且___吸收利用率高。</div>
+<div class="selection">
+<button class="but" id="btn_33" onclick="exhibit(this.id,'ans_33')">显示答案</button>
+<div class="choice" id="ans_33" style="display:none;">酪蛋白；乳糖；钙</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">2. 牛奶中的蛋白质以___为主，故不利婴儿的消化吸收。</div>
+<div class="selection">
+<button class="but" id="btn_34" onclick="exhibit(this.id,'ans_34')">显示答案</button>
+<div class="choice" id="ans_34" style="display:none;">酪蛋白</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">3. 牛奶中含有丰富的钙，但___含量较低，单用牛奶喂养婴儿时应注意加以补充。</div>
+<div class="selection">
+<button class="but" id="btn_35" onclick="exhibit(this.id,'ans_35')">显示答案</button>
+<div class="choice" id="ans_35" style="display:none;">铁</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">4. 普通酸奶的原料为牛奶、蔗糖和___</div>
+<div class="selection">
+<button class="but" id="btn_36" onclick="exhibit(this.id,'ans_36')">显示答案</button>
+<div class="choice" id="ans_36" style="display:none;">乳酸菌</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">5. 鱼类食品具有一定的预防动脉粥样硬化和冠心病的作用，这是因为鱼类食品中含有___</div>
+<div class="selection">
+<button class="but" id="btn_37" onclick="exhibit(this.id,'ans_37')">显示答案</button>
+<div class="choice" id="ans_37" style="display:none;">多不饱和脂肪酸（DHA、EPA）</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">6. 鱼类含有丰富的多不饱和脂肪酸，其中最主要的是___和___</div>
+<div class="selection">
+<button class="but" id="btn_38" onclick="exhibit(this.id,'ans_38')">显示答案</button>
+<div class="choice" id="ans_38" style="display:none;">DHA（二十二碳六烯酸）；EPA（二十碳五烯酸）</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">7. 畜禽肉中的铁以___的形式存在，是膳食铁的良好来源。</div>
+<div class="selection">
+<button class="but" id="btn_39" onclick="exhibit(this.id,'ans_39')">显示答案</button>
+<div class="choice" id="ans_39" style="display:none;">血红素铁</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">8. 禽肉、畜肉中含有可溶于水的___，使肉汤味道鲜美。</div>
+<div class="selection">
+<button class="but" id="btn_40" onclick="exhibit(this.id,'ans_40')">显示答案</button>
+<div class="choice" id="ans_40" style="display:none;">含氮浸出物</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">9. 肉类食品是人类蛋白质、脂肪、矿物质和___的重要来源之一。</div>
+<div class="selection">
+<button class="but" id="btn_41" onclick="exhibit(this.id,'ans_41')">显示答案</button>
+<div class="choice" id="ans_41" style="display:none;">B族维生素</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">10. 天然食物中蛋白质生物学价值最高的是___</div>
+<div class="selection">
+<button class="but" id="btn_42" onclick="exhibit(this.id,'ans_42')">显示答案</button>
+<div class="choice" id="ans_42" style="display:none;">鸡蛋蛋白质</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">11. 生吃鸡蛋时，由于生鸡蛋中含有抗生物素蛋白和抗胰蛋白酶，可以影响人体对___和___的消化吸收。</div>
+<div class="selection">
+<button class="but" id="btn_43" onclick="exhibit(this.id,'ans_43')">显示答案</button>
+<div class="choice" id="ans_43" style="display:none;">生物素；蛋白质</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">12. 禽蛋在营养上具有共性，都是___、___的良好来源，也是脂肪、___和微量元素的较好来源。</div>
+<div class="selection">
+<button class="but" id="btn_44" onclick="exhibit(this.id,'ans_44')">显示答案</button>
+<div class="choice" id="ans_44" style="display:none;">优质蛋白质；B族维生素；维生素A</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">13. 蛋白质在烹调过程中水解可使蛋白质更易被人体___，而水解产生的氨基酸和低聚肽有很好的___作用，可增进食欲。</div>
+<div class="selection">
+<button class="but" id="btn_45" onclick="exhibit(this.id,'ans_45')">显示答案</button>
+<div class="choice" id="ans_45" style="display:none;">消化吸收；风味呈味</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">14. 发酵豆制品的特点是经过微生物的作用，产生了植物性食品中原来不存在的___</div>
+<div class="selection">
+<button class="but" id="btn_46" onclick="exhibit(this.id,'ans_46')">显示答案</button>
+<div class="choice" id="ans_46" style="display:none;">维生素B12</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">15. 菠菜在烹饪前常用沸水焯一下，其目的是去除其中的___</div>
+<div class="selection">
+<button class="but" id="btn_47" onclick="exhibit(this.id,'ans_47')">显示答案</button>
+<div class="choice" id="ans_47" style="display:none;">草酸</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">16. 普通蔬菜的主要营养意义是为人体提供多种维生素、矿物质以及___</div>
+<div class="selection">
+<button class="but" id="btn_48" onclick="exhibit(this.id,'ans_48')">显示答案</button>
+<div class="choice" id="ans_48" style="display:none;">膳食纤维</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">17. 植物油经氢化后会产生一定量的___脂肪酸，可能促进动脉粥样硬化的发生。</div>
+<div class="selection">
+<button class="but" id="btn_49" onclick="exhibit(this.id,'ans_49')">显示答案</button>
+<div class="choice" id="ans_49" style="display:none;">反式</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">18. 为保持体内酸碱平衡，一般建议一天饮食中的酸碱性食物的比例以___为宜。</div>
+<div class="selection">
+<button class="but" id="btn_50" onclick="exhibit(this.id,'ans_50')">显示答案</button>
+<div class="choice" id="ans_50" style="display:none;">1:3</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">19. 蔬菜水果主要提供人体所必需的___、___和无机盐。</div>
+<div class="selection">
+<button class="but" id="btn_51" onclick="exhibit(this.id,'ans_51')">显示答案</button>
+<div class="choice" id="ans_51" style="display:none;">维生素；膳食纤维</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">20. 谷类食品中第一限制氨基酸是___，豆类中的第一限制氨基酸是___</div>
+<div class="selection">
+<button class="but" id="btn_52" onclick="exhibit(this.id,'ans_52')">显示答案</button>
+<div class="choice" id="ans_52" style="display:none;">赖氨酸；蛋氨酸</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">21. 鸡蛋中铁的含量很丰富，但由于鸡蛋中含有___，使铁的吸收率非常低。</div>
+<div class="selection">
+<button class="but" id="btn_53" onclick="exhibit(this.id,'ans_53')">显示答案</button>
+<div class="choice" id="ans_53" style="display:none;">卵黄高磷蛋白</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">22. 牛奶中的蛋白质以___为主，故不利婴儿的消化吸收。</div>
+<div class="selection">
+<button class="but" id="btn_54" onclick="exhibit(this.id,'ans_54')">显示答案</button>
+<div class="choice" id="ans_54" style="display:none;">酪蛋白</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">23. 粮谷类天然的互补食物是___</div>
+<div class="selection">
+<button class="but" id="btn_55" onclick="exhibit(this.id,'ans_55')">显示答案</button>
+<div class="choice" id="ans_55" style="display:none;">豆类</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">24. 可以采用___的方法来提高粮谷类中蛋白质的生物价值。</div>
+<div class="selection">
+<button class="but" id="btn_56" onclick="exhibit(this.id,'ans_56')">显示答案</button>
+<div class="choice" id="ans_56" style="display:none;">食物蛋白质互补（搭配豆类食物食用）</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">25. 妊娠期营养不良对胎体的影响有___、___和___等。</div>
+<div class="selection">
+<button class="but" id="btn_57" onclick="exhibit(this.id,'ans_57')">显示答案</button>
+<div class="choice" id="ans_57" style="display:none;">胎儿生长发育迟缓；先天性畸形；低出生体重</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">26. 婴幼儿的常见营养缺乏症主要是___、___两种。</div>
+<div class="selection">
+<button class="but" id="btn_58" onclick="exhibit(this.id,'ans_58')">显示答案</button>
+<div class="choice" id="ans_58" style="display:none;">缺铁性贫血；佝偻病</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">27. 妊娠期营养不良对母体的影响有___、___、___。</div>
+<div class="selection">
+<button class="but" id="btn_59" onclick="exhibit(this.id,'ans_59')">显示答案</button>
+<div class="choice" id="ans_59" style="display:none;">营养性贫血；骨质软化症；营养不良性水肿</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">28. 母乳喂养时间至少应持续___个月。</div>
+<div class="selection">
+<button class="but" id="btn_60" onclick="exhibit(this.id,'ans_60')">显示答案</button>
+<div class="choice" id="ans_60" style="display:none;">6</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">29. 孕妇常见的营养缺乏症有___和___。</div>
+<div class="selection">
+<button class="but" id="btn_61" onclick="exhibit(this.id,'ans_61')">显示答案</button>
+<div class="choice" id="ans_61" style="display:none;">营养性贫血；骨质软化症</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">30. 初乳富含大量的钠、氯和免疫蛋白，尤其是___和乳铁蛋白等，但乳糖和脂肪含量较成熟乳___，故易消化。</div>
+<div class="selection">
+<button class="but" id="btn_62" onclick="exhibit(this.id,'ans_62')">显示答案</button>
+<div class="choice" id="ans_62" style="display:none;">分泌型免疫球蛋白A（sIgA）；低</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">31. 婴幼儿辅食添加的时间应在___个月龄开始。</div>
+<div class="selection">
+<button class="but" id="btn_63" onclick="exhibit(this.id,'ans_63')">显示答案</button>
+<div class="choice" id="ans_63" style="display:none;">4~6</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">32. 孕妇一般可根据定期测量体重的增长正常与否来判断___摄入是否适宜。</div>
+<div class="selection">
+<button class="but" id="btn_64" onclick="exhibit(this.id,'ans_64')">显示答案</button>
+<div class="choice" id="ans_64" style="display:none;">能量</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">33. 老年人体内蛋白质的合成能力差，同时对蛋白质的吸收利用率下降，容易出现___氮平衡。</div>
+<div class="selection">
+<button class="but" id="btn_65" onclick="exhibit(this.id,'ans_65')">显示答案</button>
+<div class="choice" id="ans_65" style="display:none;">负</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">34. 老年人动物性蛋白最好的来源是___，而且优质蛋白质要求至少有___以上。</div>
+<div class="selection">
+<button class="but" id="btn_66" onclick="exhibit(this.id,'ans_66')">显示答案</button>
+<div class="choice" id="ans_66" style="display:none;">鱼类；1/2</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">35. 膳食营养素参考摄入量包括四个营养水平指标，它们是___</div>
+<div class="selection">
+<button class="but" id="btn_67" onclick="exhibit(this.id,'ans_67')">显示答案</button>
+<div class="choice" id="ans_67" style="display:none;">平均需要量(EAR)、推荐摄入量(RNI)、适宜摄入量(AI)、可耐受最高摄入量(UL)</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">36. 适宜摄入量一般大于___，而小于___。</div>
+<div class="selection">
+<button class="but" id="btn_68" onclick="exhibit(this.id,'ans_68')">显示答案</button>
+<div class="choice" id="ans_68" style="display:none;">平均需要量(EAR)；可耐受最高摄入量(UL)</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">37. 尿负荷试验可用于评价人体___营养状况。</div>
+<div class="selection">
+<button class="but" id="btn_69" onclick="exhibit(this.id,'ans_69')">显示答案</button>
+<div class="choice" id="ans_69" style="display:none;">水溶性维生素</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">38. “平衡膳食宝塔”建议的各类食物摄入量是一个___和比例。</div>
+<div class="selection">
+<button class="but" id="btn_70" onclick="exhibit(this.id,'ans_70')">显示答案</button>
+<div class="choice" id="ans_70" style="display:none;">平均值</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">39. 中国居民平衡膳食宝塔分为___层。</div>
+<div class="selection">
+<button class="but" id="btn_71" onclick="exhibit(this.id,'ans_71')">显示答案</button>
+<div class="choice" id="ans_71" style="display:none;">5</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">40. 位于中国居民“平衡膳食宝塔”底层的食物种类是___</div>
+<div class="selection">
+<button class="but" id="btn_72" onclick="exhibit(this.id,'ans_72')">显示答案</button>
+<div class="choice" id="ans_72" style="display:none;">谷类食物</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">41. 位居“平衡膳食宝塔”塔尖的食物种类是___</div>
+<div class="selection">
+<button class="but" id="btn_73" onclick="exhibit(this.id,'ans_73')">显示答案</button>
+<div class="choice" id="ans_73" style="display:none;">油脂类和食盐</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">42. 应用“平衡膳食宝塔”时，应当把营养与美味结合起来，按照___的原则调配一日三餐。</div>
+<div class="selection">
+<button class="but" id="btn_74" onclick="exhibit(this.id,'ans_74')">显示答案</button>
+<div class="choice" id="ans_74" style="display:none;">同类互换、多种多样</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">43. 每天油脂类的摄入量不应超过___克，食盐摄入量不应超过___克为宜。</div>
+<div class="selection">
+<button class="but" id="btn_75" onclick="exhibit(this.id,'ans_75')">显示答案</button>
+<div class="choice" id="ans_75" style="display:none;">25；6</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title" style="white-space:pre-line">44. 《中国居民膳食指南》把食物分为5大类：谷类食物，蔬菜和水果，___，___，油脂类。</div>
+<div class="selection">
+<button class="but" id="btn_76" onclick="exhibit(this.id,'ans_76')">显示答案</button>
+<div class="choice" id="ans_76" style="display:none;">鱼禽肉蛋等动物性食物；奶类和豆类食物</div>
+</div>
+</div>
+<div class="chapter" id="chapter2">单项选择题</div>
+<div class="topic">
+<div class="single_title">1. 具有防治动脉粥样硬化作用的脂蛋白是( )</div>
+<div class="selection">
+<script>let True77='77_D'</script>
+<button class="choice" id="77_A" onclick="isTrue(this.id,True77)">
+<span class="choice">A. </span>
+乳糜微粒
+</button>
+<button class="choice" id="77_B" onclick="isTrue(this.id,True77)">
+<span class="choice">B. </span>
+极低密度脂蛋白
+</button>
+<button class="choice" id="77_C" onclick="isTrue(this.id,True77)">
+<span class="choice">C. </span>
+低密度脂蛋白
+</button>
+<button class="choice" id="77_D" onclick="isTrue(this.id,True77)">
+<span class="choice">D. </span>
+高密度脂蛋白
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">2. 在我国人群营养问题中，被称为“潜在饥饿”的是( )</div>
+<div class="selection">
+<script>let True78='78_C'</script>
+<button class="choice" id="78_A" onclick="isTrue(this.id,True78)">
+<span class="choice">A. </span>
+蛋白质、热能营养缺乏
+</button>
+<button class="choice" id="78_B" onclick="isTrue(this.id,True78)">
+<span class="choice">B. </span>
+糖尿病
+</button>
+<button class="choice" id="78_C" onclick="isTrue(this.id,True78)">
+<span class="choice">C. </span>
+微量营养素缺乏
+</button>
+<button class="choice" id="78_D" onclick="isTrue(this.id,True78)">
+<span class="choice">D. </span>
+骨质疏松症
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">3. 对热处理最敏感的维生素是( )</div>
+<div class="selection">
+<script>let True79='79_A'</script>
+<button class="choice" id="79_A" onclick="isTrue(this.id,True79)">
+<span class="choice">A. </span>
+维生素C
+</button>
+<button class="choice" id="79_B" onclick="isTrue(this.id,True79)">
+<span class="choice">B. </span>
+维生素D
+</button>
+<button class="choice" id="79_C" onclick="isTrue(this.id,True79)">
+<span class="choice">C. </span>
+维生素E
+</button>
+<button class="choice" id="79_D" onclick="isTrue(this.id,True79)">
+<span class="choice">D. </span>
+维生素A
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">4. 最稳定的维生素为( )</div>
+<div class="selection">
+<script>let True80='80_C'</script>
+<button class="choice" id="80_A" onclick="isTrue(this.id,True80)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="80_B" onclick="isTrue(this.id,True80)">
+<span class="choice">B. </span>
+维生素E
+</button>
+<button class="choice" id="80_C" onclick="isTrue(this.id,True80)">
+<span class="choice">C. </span>
+维生素PP
+</button>
+<button class="choice" id="80_D" onclick="isTrue(this.id,True80)">
+<span class="choice">D. </span>
+维生素E
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">5. 在食物加工、烹调过程中，以下四种维生素相比较，最容易损失的是( )。</div>
+<div class="selection">
+<script>let True81='81_B'</script>
+<button class="choice" id="81_A" onclick="isTrue(this.id,True81)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="81_B" onclick="isTrue(this.id,True81)">
+<span class="choice">B. </span>
+维生素B1
+</button>
+<button class="choice" id="81_C" onclick="isTrue(this.id,True81)">
+<span class="choice">C. </span>
+维生素D
+</button>
+<button class="choice" id="81_D" onclick="isTrue(this.id,True81)">
+<span class="choice">D. </span>
+维生素E
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">6. 水溶性维生素摄入过多时( )</div>
+<div class="selection">
+<script>let True82='82_B'</script>
+<button class="choice" id="82_A" onclick="isTrue(this.id,True82)">
+<span class="choice">A. </span>
+可在体内大量贮存
+</button>
+<button class="choice" id="82_B" onclick="isTrue(this.id,True82)">
+<span class="choice">B. </span>
+可经尿液排出体外
+</button>
+<button class="choice" id="82_C" onclick="isTrue(this.id,True82)">
+<span class="choice">C. </span>
+极易引起中毒
+</button>
+<button class="choice" id="82_D" onclick="isTrue(this.id,True82)">
+<span class="choice">D. </span>
+通过胆汁缓慢排出体外
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">7. 属于水溶性维生素的是( )</div>
+<div class="selection">
+<script>let True83='83_D'</script>
+<button class="choice" id="83_A" onclick="isTrue(this.id,True83)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="83_B" onclick="isTrue(this.id,True83)">
+<span class="choice">B. </span>
+维生素E
+</button>
+<button class="choice" id="83_C" onclick="isTrue(this.id,True83)">
+<span class="choice">C. </span>
+维生素D
+</button>
+<button class="choice" id="83_D" onclick="isTrue(this.id,True83)">
+<span class="choice">D. </span>
+维生素B1
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">8. 以下属于脂溶性维生素的是( )。</div>
+<div class="selection">
+<script>let True84='84_D'</script>
+<button class="choice" id="84_A" onclick="isTrue(this.id,True84)">
+<span class="choice">A. </span>
+维生素B
+</button>
+<button class="choice" id="84_B" onclick="isTrue(this.id,True84)">
+<span class="choice">B. </span>
+维生素C
+</button>
+<button class="choice" id="84_C" onclick="isTrue(this.id,True84)">
+<span class="choice">C. </span>
+维生素H
+</button>
+<button class="choice" id="84_D" onclick="isTrue(this.id,True84)">
+<span class="choice">D. </span>
+维生素D
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">9. 长期过量摄入可导致中毒的维生素是( )</div>
+<div class="selection">
+<script>let True85='85_D'</script>
+<button class="choice" id="85_A" onclick="isTrue(this.id,True85)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="85_B" onclick="isTrue(this.id,True85)">
+<span class="choice">B. </span>
+维生素C
+</button>
+<button class="choice" id="85_C" onclick="isTrue(this.id,True85)">
+<span class="choice">C. </span>
+叶酸
+</button>
+<button class="choice" id="85_D" onclick="isTrue(this.id,True85)">
+<span class="choice">D. </span>
+维生素D
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">10. 与机体钙营养状况关系最为密切的维生素是( )</div>
+<div class="selection">
+<script>let True86='86_C'</script>
+<button class="choice" id="86_A" onclick="isTrue(this.id,True86)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="86_B" onclick="isTrue(this.id,True86)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="86_C" onclick="isTrue(this.id,True86)">
+<span class="choice">C. </span>
+维生素D
+</button>
+<button class="choice" id="86_D" onclick="isTrue(this.id,True86)">
+<span class="choice">D. </span>
+维生素E
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">11. 以骨矿物质和基质等比例减少为特征表现的疾病是( )</div>
+<div class="selection">
+<script>let True87='87_A'</script>
+<button class="choice" id="87_A" onclick="isTrue(this.id,True87)">
+<span class="choice">A. </span>
+骨质疏松症
+</button>
+<button class="choice" id="87_B" onclick="isTrue(this.id,True87)">
+<span class="choice">B. </span>
+成人骨软化症
+</button>
+<button class="choice" id="87_C" onclick="isTrue(this.id,True87)">
+<span class="choice">C. </span>
+儿童佝偻病
+</button>
+<button class="choice" id="87_D" onclick="isTrue(this.id,True87)">
+<span class="choice">D. </span>
+手足搐搦
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">12. 日晒可防止缺钙的原因是由于紫外线可促进机体( )的生成。</div>
+<div class="selection">
+<script>let True88='88_A'</script>
+<button class="choice" id="88_A" onclick="isTrue(this.id,True88)">
+<span class="choice">A. </span>
+维生素D
+</button>
+<button class="choice" id="88_B" onclick="isTrue(this.id,True88)">
+<span class="choice">B. </span>
+维生素C
+</button>
+<button class="choice" id="88_C" onclick="isTrue(this.id,True88)">
+<span class="choice">C. </span>
+钙
+</button>
+<button class="choice" id="88_D" onclick="isTrue(this.id,True88)">
+<span class="choice">D. </span>
+磷
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">13. 成年女性的生理状况受激素水平的影响较大，若( )不足，将影响内分泌。</div>
+<div class="selection">
+<script>let True89='89_D'</script>
+<button class="choice" id="89_A" onclick="isTrue(this.id,True89)">
+<span class="choice">A. </span>
+VitE
+</button>
+<button class="choice" id="89_B" onclick="isTrue(this.id,True89)">
+<span class="choice">B. </span>
+VitC
+</button>
+<button class="choice" id="89_C" onclick="isTrue(this.id,True89)">
+<span class="choice">C. </span>
+VitK
+</button>
+<button class="choice" id="89_D" onclick="isTrue(this.id,True89)">
+<span class="choice">D. </span>
+VitD
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">14. 预防小儿佝偻病最经济、最方便、最安全的办法是( )</div>
+<div class="selection">
+<script>let True90='90_C'</script>
+<button class="choice" id="90_A" onclick="isTrue(this.id,True90)">
+<span class="choice">A. </span>
+补充鱼肝油
+</button>
+<button class="choice" id="90_B" onclick="isTrue(this.id,True90)">
+<span class="choice">B. </span>
+补钙
+</button>
+<button class="choice" id="90_C" onclick="isTrue(this.id,True90)">
+<span class="choice">C. </span>
+日光照射
+</button>
+<button class="choice" id="90_D" onclick="isTrue(this.id,True90)">
+<span class="choice">D. </span>
+喝牛奶
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">15. 以下含维生素D最丰富的食物是( )</div>
+<div class="selection">
+<script>let True91='91_A'</script>
+<button class="choice" id="91_A" onclick="isTrue(this.id,True91)">
+<span class="choice">A. </span>
+动物肝脏
+</button>
+<button class="choice" id="91_B" onclick="isTrue(this.id,True91)">
+<span class="choice">B. </span>
+禽肉
+</button>
+<button class="choice" id="91_C" onclick="isTrue(this.id,True91)">
+<span class="choice">C. </span>
+蔬菜
+</button>
+<button class="choice" id="91_D" onclick="isTrue(this.id,True91)">
+<span class="choice">D. </span>
+大豆
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">16. 在体内可转化为维生素A的是( )</div>
+<div class="selection">
+<script>let True92='92_B'</script>
+<button class="choice" id="92_A" onclick="isTrue(this.id,True92)">
+<span class="choice">A. </span>
+维生素E
+</button>
+<button class="choice" id="92_B" onclick="isTrue(this.id,True92)">
+<span class="choice">B. </span>
+胡萝卜素
+</button>
+<button class="choice" id="92_C" onclick="isTrue(this.id,True92)">
+<span class="choice">C. </span>
+维生素D
+</button>
+<button class="choice" id="92_D" onclick="isTrue(this.id,True92)">
+<span class="choice">D. </span>
+不饱和脂肪酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">17. 某个体每天从食物中摄取2000IU维生素A和1000微克β-胡萝卜素，则该个体摄入的视黄醇当量是( )</div>
+<div class="selection">
+<script>let True93='93_C'</script>
+<button class="choice" id="93_A" onclick="isTrue(this.id,True93)">
+<span class="choice">A. </span>
+501微克
+</button>
+<button class="choice" id="93_B" onclick="isTrue(this.id,True93)">
+<span class="choice">B. </span>
+634微克
+</button>
+<button class="choice" id="93_C" onclick="isTrue(this.id,True93)">
+<span class="choice">C. </span>
+767微克
+</button>
+<button class="choice" id="93_D" onclick="isTrue(this.id,True93)">
+<span class="choice">D. </span>
+900微克
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">18. 某人服用的营养素补充剂中含5000IU维生素A, 相当于视黄醇当量为( )</div>
+<div class="selection">
+<script>let True94='94_C'</script>
+<button class="choice" id="94_A" onclick="isTrue(this.id,True94)">
+<span class="choice">A. </span>
+416μg
+</button>
+<button class="choice" id="94_B" onclick="isTrue(this.id,True94)">
+<span class="choice">B. </span>
+833μg
+</button>
+<button class="choice" id="94_C" onclick="isTrue(this.id,True94)">
+<span class="choice">C. </span>
+1500μg
+</button>
+<button class="choice" id="94_D" onclick="isTrue(this.id,True94)">
+<span class="choice">D. </span>
+5000μg
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">19. 维生素A的生理功能是( )。</div>
+<div class="selection">
+<script>let True95='95_B'</script>
+<button class="choice" id="95_A" onclick="isTrue(this.id,True95)">
+<span class="choice">A. </span>
+抗佝偻病
+</button>
+<button class="choice" id="95_B" onclick="isTrue(this.id,True95)">
+<span class="choice">B. </span>
+抗干眼病
+</button>
+<button class="choice" id="95_C" onclick="isTrue(this.id,True95)">
+<span class="choice">C. </span>
+促进血液凝固
+</button>
+<button class="choice" id="95_D" onclick="isTrue(this.id,True95)">
+<span class="choice">D. </span>
+预防脚气病
+</button>
+<button class="choice" id="95_E" onclick="isTrue(this.id,True95)">
+<span class="choice">E. </span>
+预防唇舌炎
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">20. 维生素A缺乏可导致角膜干燥，这和它的哪项功能有关( )。</div>
+<div class="selection">
+<script>let True96='96_A'</script>
+<button class="choice" id="96_A" onclick="isTrue(this.id,True96)">
+<span class="choice">A. </span>
+促进上皮细胞健康
+</button>
+<button class="choice" id="96_B" onclick="isTrue(this.id,True96)">
+<span class="choice">B. </span>
+维持正常视觉
+</button>
+<button class="choice" id="96_C" onclick="isTrue(this.id,True96)">
+<span class="choice">C. </span>
+抗氧化
+</button>
+<button class="choice" id="96_D" onclick="isTrue(this.id,True96)">
+<span class="choice">D. </span>
+促进骨骼生长
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">21. 毛囊角化主要是由于缺乏( )</div>
+<div class="selection">
+<script>let True97='97_A'</script>
+<button class="choice" id="97_A" onclick="isTrue(this.id,True97)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="97_B" onclick="isTrue(this.id,True97)">
+<span class="choice">B. </span>
+维生素E
+</button>
+<button class="choice" id="97_C" onclick="isTrue(this.id,True97)">
+<span class="choice">C. </span>
+尼克酸
+</button>
+<button class="choice" id="97_D" onclick="isTrue(this.id,True97)">
+<span class="choice">D. </span>
+维生素B12
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">22. 眼部出现“毕托氏斑”是因为缺乏( )</div>
+<div class="selection">
+<script>let True98='98_A'</script>
+<button class="choice" id="98_A" onclick="isTrue(this.id,True98)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="98_B" onclick="isTrue(this.id,True98)">
+<span class="choice">B. </span>
+维生素B1
+</button>
+<button class="choice" id="98_C" onclick="isTrue(this.id,True98)">
+<span class="choice">C. </span>
+维生素B2
+</button>
+<button class="choice" id="98_D" onclick="isTrue(this.id,True98)">
+<span class="choice">D. </span>
+维生素D
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">23. 夜盲症可能是由于缺乏( )</div>
+<div class="selection">
+<script>let True99='99_A'</script>
+<button class="choice" id="99_A" onclick="isTrue(this.id,True99)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="99_B" onclick="isTrue(this.id,True99)">
+<span class="choice">B. </span>
+维生素D
+</button>
+<button class="choice" id="99_C" onclick="isTrue(this.id,True99)">
+<span class="choice">C. </span>
+维生素B1
+</button>
+<button class="choice" id="99_D" onclick="isTrue(this.id,True99)">
+<span class="choice">D. </span>
+维生素B2
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">24. 暗适应时间延长是因为缺乏( )</div>
+<div class="selection">
+<script>let True100='100_A'</script>
+<button class="choice" id="100_A" onclick="isTrue(this.id,True100)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="100_B" onclick="isTrue(this.id,True100)">
+<span class="choice">B. </span>
+维生素B1
+</button>
+<button class="choice" id="100_C" onclick="isTrue(this.id,True100)">
+<span class="choice">C. </span>
+维生素B2
+</button>
+<button class="choice" id="100_D" onclick="isTrue(this.id,True100)">
+<span class="choice">D. </span>
+维生素C
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">25. 过量食用后，最容易引起维生素A中毒的是( )</div>
+<div class="selection">
+<script>let True101='101_D'</script>
+<button class="choice" id="101_A" onclick="isTrue(this.id,True101)">
+<span class="choice">A. </span>
+瘦猪肉
+</button>
+<button class="choice" id="101_B" onclick="isTrue(this.id,True101)">
+<span class="choice">B. </span>
+胡萝卜
+</button>
+<button class="choice" id="101_C" onclick="isTrue(this.id,True101)">
+<span class="choice">C. </span>
+芒果
+</button>
+<button class="choice" id="101_D" onclick="isTrue(this.id,True101)">
+<span class="choice">D. </span>
+鱼肝油
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">26. 维生素E的生理功能是( )。</div>
+<div class="selection">
+<script>let True102='102_C'</script>
+<button class="choice" id="102_A" onclick="isTrue(this.id,True102)">
+<span class="choice">A. </span>
+抗干眼病
+</button>
+<button class="choice" id="102_B" onclick="isTrue(this.id,True102)">
+<span class="choice">B. </span>
+抗佝偻病
+</button>
+<button class="choice" id="102_C" onclick="isTrue(this.id,True102)">
+<span class="choice">C. </span>
+预防不育症
+</button>
+<button class="choice" id="102_D" onclick="isTrue(this.id,True102)">
+<span class="choice">D. </span>
+促进血液凝固
+</button>
+<button class="choice" id="102_E" onclick="isTrue(this.id,True102)">
+<span class="choice">E. </span>
+预防癞皮病
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">27. 以下含维生素C最丰富的水果是( )</div>
+<div class="selection">
+<script>let True103='103_C'</script>
+<button class="choice" id="103_A" onclick="isTrue(this.id,True103)">
+<span class="choice">A. </span>
+梨
+</button>
+<button class="choice" id="103_B" onclick="isTrue(this.id,True103)">
+<span class="choice">B. </span>
+苹果
+</button>
+<button class="choice" id="103_C" onclick="isTrue(this.id,True103)">
+<span class="choice">C. </span>
+猕猴桃
+</button>
+<button class="choice" id="103_D" onclick="isTrue(this.id,True103)">
+<span class="choice">D. </span>
+蜜桃
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">28. 在国外有“维生素C之王”美誉的水果是( )</div>
+<div class="selection">
+<script>let True104='104_C'</script>
+<button class="choice" id="104_A" onclick="isTrue(this.id,True104)">
+<span class="choice">A. </span>
+葡萄
+</button>
+<button class="choice" id="104_B" onclick="isTrue(this.id,True104)">
+<span class="choice">B. </span>
+草莓
+</button>
+<button class="choice" id="104_C" onclick="isTrue(this.id,True104)">
+<span class="choice">C. </span>
+猕猴桃
+</button>
+<button class="choice" id="104_D" onclick="isTrue(this.id,True104)">
+<span class="choice">D. </span>
+番茄
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">29. 以下水果中维生素C含量最高的是( )</div>
+<div class="selection">
+<script>let True105='105_C'</script>
+<button class="choice" id="105_A" onclick="isTrue(this.id,True105)">
+<span class="choice">A. </span>
+苹果
+</button>
+<button class="choice" id="105_B" onclick="isTrue(this.id,True105)">
+<span class="choice">B. </span>
+桃
+</button>
+<button class="choice" id="105_C" onclick="isTrue(this.id,True105)">
+<span class="choice">C. </span>
+鲜枣
+</button>
+<button class="choice" id="105_D" onclick="isTrue(this.id,True105)">
+<span class="choice">D. </span>
+草莓
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">30. 引起人类患坏血病的原因是缺乏( )</div>
+<div class="selection">
+<script>let True106='106_C'</script>
+<button class="choice" id="106_A" onclick="isTrue(this.id,True106)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="106_B" onclick="isTrue(this.id,True106)">
+<span class="choice">B. </span>
+维生素A
+</button>
+<button class="choice" id="106_C" onclick="isTrue(this.id,True106)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="106_D" onclick="isTrue(this.id,True106)">
+<span class="choice">D. </span>
+维生素D
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">31. 维生素C的生理功能是( )。</div>
+<div class="selection">
+<script>let True107='107_D'</script>
+<button class="choice" id="107_A" onclick="isTrue(this.id,True107)">
+<span class="choice">A. </span>
+抗干眼病
+</button>
+<button class="choice" id="107_B" onclick="isTrue(this.id,True107)">
+<span class="choice">B. </span>
+抗佝偻病
+</button>
+<button class="choice" id="107_C" onclick="isTrue(this.id,True107)">
+<span class="choice">C. </span>
+预防不育症
+</button>
+<button class="choice" id="107_D" onclick="isTrue(this.id,True107)">
+<span class="choice">D. </span>
+抗坏血病
+</button>
+<button class="choice" id="107_E" onclick="isTrue(this.id,True107)">
+<span class="choice">E. </span>
+抗皮炎
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">32. 关于维生素C, 下列哪种说法是正确的( )。</div>
+<div class="selection">
+<script>let True108='108_B'</script>
+<button class="choice" id="108_A" onclick="isTrue(this.id,True108)">
+<span class="choice">A. </span>
+维生素C是水溶性维生素，很容易从体内排出，所以无毒
+</button>
+<button class="choice" id="108_B" onclick="isTrue(this.id,True108)">
+<span class="choice">B. </span>
+维生素C多吃也有毒性
+</button>
+<button class="choice" id="108_C" onclick="isTrue(this.id,True108)">
+<span class="choice">C. </span>
+维生素C不仅无毒，多吃还能预防慢性疾病
+</button>
+<button class="choice" id="108_D" onclick="isTrue(this.id,True108)">
+<span class="choice">D. </span>
+维生素C的作用带很宽，少吃也不会有问题
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">33. 下列做法不利于膳食中维生素C保留的是( )</div>
+<div class="selection">
+<script>let True109='109_B'</script>
+<button class="choice" id="109_A" onclick="isTrue(this.id,True109)">
+<span class="choice">A. </span>
+多吃新鲜蔬菜水果
+</button>
+<button class="choice" id="109_B" onclick="isTrue(this.id,True109)">
+<span class="choice">B. </span>
+蔬菜进行长时间熬煮
+</button>
+<button class="choice" id="109_C" onclick="isTrue(this.id,True109)">
+<span class="choice">C. </span>
+现吃现做，不吃剩菜
+</button>
+<button class="choice" id="109_D" onclick="isTrue(this.id,True109)">
+<span class="choice">D. </span>
+烹调蔬菜不可加碱
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">34. 牛奶经巴氏消毒后主要损失的营养素是</div>
+<div class="selection">
+<script>let True110='110_C'</script>
+<button class="choice" id="110_A" onclick="isTrue(this.id,True110)">
+<span class="choice">A. </span>
+维生素B6
+</button>
+<button class="choice" id="110_B" onclick="isTrue(this.id,True110)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="110_C" onclick="isTrue(this.id,True110)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="110_D" onclick="isTrue(this.id,True110)">
+<span class="choice">D. </span>
+维生素A
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">35. 炸熟的肉会损失较多的营养素是( )</div>
+<div class="selection">
+<script>let True111='111_B'</script>
+<button class="choice" id="111_A" onclick="isTrue(this.id,True111)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="111_B" onclick="isTrue(this.id,True111)">
+<span class="choice">B. </span>
+维生素B1
+</button>
+<button class="choice" id="111_C" onclick="isTrue(this.id,True111)">
+<span class="choice">C. </span>
+维生素E
+</button>
+<button class="choice" id="111_D" onclick="isTrue(this.id,True111)">
+<span class="choice">D. </span>
+维生素D
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">36. 维生素Bl缺乏可引起( )</div>
+<div class="selection">
+<script>let True112='112_D'</script>
+<button class="choice" id="112_A" onclick="isTrue(this.id,True112)">
+<span class="choice">A. </span>
+蛋白质―能量缺乏
+</button>
+<button class="choice" id="112_B" onclick="isTrue(this.id,True112)">
+<span class="choice">B. </span>
+干眼病
+</button>
+<button class="choice" id="112_C" onclick="isTrue(this.id,True112)">
+<span class="choice">C. </span>
+坏血病
+</button>
+<button class="choice" id="112_D" onclick="isTrue(this.id,True112)">
+<span class="choice">D. </span>
+脚气病
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">37. ( )缺乏可引起脚气病，多发生在我国南方及东南亚一带，是因为过多地食用精白米面所致。</div>
+<div class="selection">
+<script>let True113='113_A'</script>
+<button class="choice" id="113_A" onclick="isTrue(this.id,True113)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="113_B" onclick="isTrue(this.id,True113)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="113_C" onclick="isTrue(this.id,True113)">
+<span class="choice">C. </span>
+维生素B6
+</button>
+<button class="choice" id="113_D" onclick="isTrue(this.id,True113)">
+<span class="choice">D. </span>
+维生素B12
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">38. 加强粮食加工的指导是预防( )缺乏病重要措施之一，防止谷物碾磨过细导致硫胺素的耗损。</div>
+<div class="selection">
+<script>let True114='114_B'</script>
+<button class="choice" id="114_A" onclick="isTrue(this.id,True114)">
+<span class="choice">A. </span>
+VitA
+</button>
+<button class="choice" id="114_B" onclick="isTrue(this.id,True114)">
+<span class="choice">B. </span>
+VitB1
+</button>
+<button class="choice" id="114_C" onclick="isTrue(this.id,True114)">
+<span class="choice">C. </span>
+VitD
+</button>
+<button class="choice" id="114_D" onclick="isTrue(this.id,True114)">
+<span class="choice">D. </span>
+VitC
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">39. 关于预防脚气病的膳食措施正确的是( )</div>
+<div class="selection">
+<script>let True115='115_B'</script>
+<button class="choice" id="115_A" onclick="isTrue(this.id,True115)">
+<span class="choice">A. </span>
+多吃精白米面
+</button>
+<button class="choice" id="115_B" onclick="isTrue(this.id,True115)">
+<span class="choice">B. </span>
+多吃粗粮和豆类
+</button>
+<button class="choice" id="115_C" onclick="isTrue(this.id,True115)">
+<span class="choice">C. </span>
+煮粥时加碱处理
+</button>
+<button class="choice" id="115_D" onclick="isTrue(this.id,True115)">
+<span class="choice">D. </span>
+洗米时多次淘洗
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">40. 以下植物性食物是维生素B1最佳来源的是( )</div>
+<div class="selection">
+<script>let True116='116_B'</script>
+<button class="choice" id="116_A" onclick="isTrue(this.id,True116)">
+<span class="choice">A. </span>
+水果类
+</button>
+<button class="choice" id="116_B" onclick="isTrue(this.id,True116)">
+<span class="choice">B. </span>
+豆类
+</button>
+<button class="choice" id="116_C" onclick="isTrue(this.id,True116)">
+<span class="choice">C. </span>
+坚果类
+</button>
+<button class="choice" id="116_D" onclick="isTrue(this.id,True116)">
+<span class="choice">D. </span>
+蔬菜类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">41. 被称作核黄素的维生素是( )</div>
+<div class="selection">
+<script>let True117='117_B'</script>
+<button class="choice" id="117_A" onclick="isTrue(this.id,True117)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="117_B" onclick="isTrue(this.id,True117)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="117_C" onclick="isTrue(this.id,True117)">
+<span class="choice">C. </span>
+维生素B6
+</button>
+<button class="choice" id="117_D" onclick="isTrue(this.id,True117)">
+<span class="choice">D. </span>
+维生素B12
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">42. 维生素B2的生理功能是( )</div>
+<div class="selection">
+<script>let True118='118_E'</script>
+<button class="choice" id="118_A" onclick="isTrue(this.id,True118)">
+<span class="choice">A. </span>
+抗佝偻病
+</button>
+<button class="choice" id="118_B" onclick="isTrue(this.id,True118)">
+<span class="choice">B. </span>
+预防不育症
+</button>
+<button class="choice" id="118_C" onclick="isTrue(this.id,True118)">
+<span class="choice">C. </span>
+促进血液凝固
+</button>
+<button class="choice" id="118_D" onclick="isTrue(this.id,True118)">
+<span class="choice">D. </span>
+预防脚气病
+</button>
+<button class="choice" id="118_E" onclick="isTrue(this.id,True118)">
+<span class="choice">E. </span>
+预防唇舌炎
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">43. 学生考试期间出现口角炎、阴囊皮炎可能是因为机体缺乏( )</div>
+<div class="selection">
+<script>let True119='119_B'</script>
+<button class="choice" id="119_A" onclick="isTrue(this.id,True119)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="119_B" onclick="isTrue(this.id,True119)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="119_C" onclick="isTrue(this.id,True119)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="119_D" onclick="isTrue(this.id,True119)">
+<span class="choice">D. </span>
+叶酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">44. 脂溢性皮炎的发生是由于缺乏维生素( )</div>
+<div class="selection">
+<script>let True120='120_C'</script>
+<button class="choice" id="120_A" onclick="isTrue(this.id,True120)">
+<span class="choice">A. </span>
+B1
+</button>
+<button class="choice" id="120_B" onclick="isTrue(this.id,True120)">
+<span class="choice">B. </span>
+B6
+</button>
+<button class="choice" id="120_C" onclick="isTrue(this.id,True120)">
+<span class="choice">C. </span>
+B2
+</button>
+<button class="choice" id="120_D" onclick="isTrue(this.id,True120)">
+<span class="choice">D. </span>
+B12
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">45. 缺乏维生素B2的典型症状是( )</div>
+<div class="selection">
+<script>let True121='121_C'</script>
+<button class="choice" id="121_A" onclick="isTrue(this.id,True121)">
+<span class="choice">A. </span>
+夜盲症
+</button>
+<button class="choice" id="121_B" onclick="isTrue(this.id,True121)">
+<span class="choice">B. </span>
+脚气病
+</button>
+<button class="choice" id="121_C" onclick="isTrue(this.id,True121)">
+<span class="choice">C. </span>
+地图舌
+</button>
+<button class="choice" id="121_D" onclick="isTrue(this.id,True121)">
+<span class="choice">D. </span>
+坏血病
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">46. 维生素B2缺乏引起的眼部症状是( )</div>
+<div class="selection">
+<script>let True122='122_D'</script>
+<button class="choice" id="122_A" onclick="isTrue(this.id,True122)">
+<span class="choice">A. </span>
+夜盲症
+</button>
+<button class="choice" id="122_B" onclick="isTrue(this.id,True122)">
+<span class="choice">B. </span>
+毕托氏斑
+</button>
+<button class="choice" id="122_C" onclick="isTrue(this.id,True122)">
+<span class="choice">C. </span>
+雀目眼
+</button>
+<button class="choice" id="122_D" onclick="isTrue(this.id,True122)">
+<span class="choice">D. </span>
+畏光流泪并有烧灼感
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">47. ( )参与糖和脂肪的代谢，帮助皮肤和头发维持最佳状态。主要来源于绿叶蔬菜、乳品等食物。</div>
+<div class="selection">
+<script>let True123='123_B'</script>
+<button class="choice" id="123_A" onclick="isTrue(this.id,True123)">
+<span class="choice">A. </span>
+VitK
+</button>
+<button class="choice" id="123_B" onclick="isTrue(this.id,True123)">
+<span class="choice">B. </span>
+VitB2
+</button>
+<button class="choice" id="123_C" onclick="isTrue(this.id,True123)">
+<span class="choice">C. </span>
+VitD
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">48. 以下食物含维生素B2最丰富的是( )</div>
+<div class="selection">
+<script>let True124='124_D'</script>
+<button class="choice" id="124_A" onclick="isTrue(this.id,True124)">
+<span class="choice">A. </span>
+谷类
+</button>
+<button class="choice" id="124_B" onclick="isTrue(this.id,True124)">
+<span class="choice">B. </span>
+蔬菜
+</button>
+<button class="choice" id="124_C" onclick="isTrue(this.id,True124)">
+<span class="choice">C. </span>
+水果
+</button>
+<button class="choice" id="124_D" onclick="isTrue(this.id,True124)">
+<span class="choice">D. </span>
+肉类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">49. 豆制品经微生物发酵后新产生的维生素是( )</div>
+<div class="selection">
+<script>let True125='125_D'</script>
+<button class="choice" id="125_A" onclick="isTrue(this.id,True125)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="125_B" onclick="isTrue(this.id,True125)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="125_C" onclick="isTrue(this.id,True125)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="125_D" onclick="isTrue(this.id,True125)">
+<span class="choice">D. </span>
+维生素B12
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">50. 以下属于人体必需微量元素的是( )</div>
+<div class="selection">
+<script>let True126='126_C'</script>
+<button class="choice" id="126_A" onclick="isTrue(this.id,True126)">
+<span class="choice">A. </span>
+钙
+</button>
+<button class="choice" id="126_B" onclick="isTrue(this.id,True126)">
+<span class="choice">B. </span>
+钾
+</button>
+<button class="choice" id="126_C" onclick="isTrue(this.id,True126)">
+<span class="choice">C. </span>
+碘
+</button>
+<button class="choice" id="126_D" onclick="isTrue(this.id,True126)">
+<span class="choice">D. </span>
+磷
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">51. 人体必需微量元素包括( )</div>
+<div class="selection">
+<script>let True127='127_C'</script>
+<button class="choice" id="127_A" onclick="isTrue(this.id,True127)">
+<span class="choice">A. </span>
+硫、铁、氯
+</button>
+<button class="choice" id="127_B" onclick="isTrue(this.id,True127)">
+<span class="choice">B. </span>
+碘、镁、氟
+</button>
+<button class="choice" id="127_C" onclick="isTrue(this.id,True127)">
+<span class="choice">C. </span>
+铁、铬、钴
+</button>
+<button class="choice" id="127_D" onclick="isTrue(this.id,True127)">
+<span class="choice">D. </span>
+钙、锌、碘
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">52. 以下属于痕量元素的是</div>
+<div class="selection">
+<script>let True128='128_B'</script>
+<button class="choice" id="128_A" onclick="isTrue(this.id,True128)">
+<span class="choice">A. </span>
+钾
+</button>
+<button class="choice" id="128_B" onclick="isTrue(this.id,True128)">
+<span class="choice">B. </span>
+锌
+</button>
+<button class="choice" id="128_C" onclick="isTrue(this.id,True128)">
+<span class="choice">C. </span>
+钙
+</button>
+<button class="choice" id="128_D" onclick="isTrue(this.id,True128)">
+<span class="choice">D. </span>
+氯
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">53. 有潜在毒性，且不可能有营养作用的元素是</div>
+<div class="selection">
+<script>let True129='129_D'</script>
+<button class="choice" id="129_A" onclick="isTrue(this.id,True129)">
+<span class="choice">A. </span>
+铜
+</button>
+<button class="choice" id="129_B" onclick="isTrue(this.id,True129)">
+<span class="choice">B. </span>
+钴
+</button>
+<button class="choice" id="129_C" onclick="isTrue(this.id,True129)">
+<span class="choice">C. </span>
+铬
+</button>
+<button class="choice" id="129_D" onclick="isTrue(this.id,True129)">
+<span class="choice">D. </span>
+镉
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">54. 从营养学的角度看，菠菜食用前在沸水中烫一下是为了去除部分( )</div>
+<div class="selection">
+<script>let True130='130_B'</script>
+<button class="choice" id="130_A" onclick="isTrue(this.id,True130)">
+<span class="choice">A. </span>
+植酸
+</button>
+<button class="choice" id="130_B" onclick="isTrue(this.id,True130)">
+<span class="choice">B. </span>
+草酸
+</button>
+<button class="choice" id="130_C" onclick="isTrue(this.id,True130)">
+<span class="choice">C. </span>
+磷酸
+</button>
+<button class="choice" id="130_D" onclick="isTrue(this.id,True130)">
+<span class="choice">D. </span>
+鞣酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">55. 属于成碱性的食物是( )</div>
+<div class="selection">
+<script>let True131='131_D'</script>
+<button class="choice" id="131_A" onclick="isTrue(this.id,True131)">
+<span class="choice">A. </span>
+鸡蛋
+</button>
+<button class="choice" id="131_B" onclick="isTrue(this.id,True131)">
+<span class="choice">B. </span>
+猪肉
+</button>
+<button class="choice" id="131_C" onclick="isTrue(this.id,True131)">
+<span class="choice">C. </span>
+大米
+</button>
+<button class="choice" id="131_D" onclick="isTrue(this.id,True131)">
+<span class="choice">D. </span>
+橘子
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">56. 以下属于碱性食品的是( )</div>
+<div class="selection">
+<script>let True132='132_B'</script>
+<button class="choice" id="132_A" onclick="isTrue(this.id,True132)">
+<span class="choice">A. </span>
+乌鱼籽
+</button>
+<button class="choice" id="132_B" onclick="isTrue(this.id,True132)">
+<span class="choice">B. </span>
+柠檬
+</button>
+<button class="choice" id="132_C" onclick="isTrue(this.id,True132)">
+<span class="choice">C. </span>
+猪肉
+</button>
+<button class="choice" id="132_D" onclick="isTrue(this.id,True132)">
+<span class="choice">D. </span>
+乳酪
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">57. 属于成酸性的食物是( )</div>
+<div class="selection">
+<script>let True133='133_A'</script>
+<button class="choice" id="133_A" onclick="isTrue(this.id,True133)">
+<span class="choice">A. </span>
+蛋类
+</button>
+<button class="choice" id="133_B" onclick="isTrue(this.id,True133)">
+<span class="choice">B. </span>
+豆类
+</button>
+<button class="choice" id="133_C" onclick="isTrue(this.id,True133)">
+<span class="choice">C. </span>
+蔬菜
+</button>
+<button class="choice" id="133_D" onclick="isTrue(this.id,True133)">
+<span class="choice">D. </span>
+牛奶
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">58. 下列哪类食物为酸性食物( )。</div>
+<div class="selection">
+<script>let True134='134_B'</script>
+<button class="choice" id="134_A" onclick="isTrue(this.id,True134)">
+<span class="choice">A. </span>
+大白菜
+</button>
+<button class="choice" id="134_B" onclick="isTrue(this.id,True134)">
+<span class="choice">B. </span>
+鱼
+</button>
+<button class="choice" id="134_C" onclick="isTrue(this.id,True134)">
+<span class="choice">C. </span>
+苹果
+</button>
+<button class="choice" id="134_D" onclick="isTrue(this.id,True134)">
+<span class="choice">D. </span>
+茶叶
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">59. 为了保持体内酸碱平衡，建议一天饮食中酸、碱性食品比例应为( )</div>
+<div class="selection">
+<script>let True135='135_A'</script>
+<button class="choice" id="135_A" onclick="isTrue(this.id,True135)">
+<span class="choice">A. </span>
+1﹕3
+</button>
+<button class="choice" id="135_B" onclick="isTrue(this.id,True135)">
+<span class="choice">B. </span>
+1﹕2
+</button>
+<button class="choice" id="135_C" onclick="isTrue(this.id,True135)">
+<span class="choice">C. </span>
+1﹕1
+</button>
+<button class="choice" id="135_D" onclick="isTrue(this.id,True135)">
+<span class="choice">D. </span>
+3﹕1
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">60. 对铁吸收起抑制作用的膳食因素是( )</div>
+<div class="selection">
+<script>let True136='136_B'</script>
+<button class="choice" id="136_A" onclick="isTrue(this.id,True136)">
+<span class="choice">A. </span>
+“肉因子”
+</button>
+<button class="choice" id="136_B" onclick="isTrue(this.id,True136)">
+<span class="choice">B. </span>
+草酸
+</button>
+<button class="choice" id="136_C" onclick="isTrue(this.id,True136)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="136_D" onclick="isTrue(this.id,True136)">
+<span class="choice">D. </span>
+核黄素
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">61. 有利于非血红素铁吸收的是( )</div>
+<div class="selection">
+<script>let True137='137_A'</script>
+<button class="choice" id="137_A" onclick="isTrue(this.id,True137)">
+<span class="choice">A. </span>
+维生素C
+</button>
+<button class="choice" id="137_B" onclick="isTrue(this.id,True137)">
+<span class="choice">B. </span>
+钙
+</button>
+<button class="choice" id="137_C" onclick="isTrue(this.id,True137)">
+<span class="choice">C. </span>
+草酸
+</button>
+<button class="choice" id="137_D" onclick="isTrue(this.id,True137)">
+<span class="choice">D. </span>
+膳食纤维
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">62. 下列能促进膳食中铁吸收的是( )</div>
+<div class="selection">
+<script>let True138='138_A'</script>
+<button class="choice" id="138_A" onclick="isTrue(this.id,True138)">
+<span class="choice">A. </span>
+抗坏血酸
+</button>
+<button class="choice" id="138_B" onclick="isTrue(this.id,True138)">
+<span class="choice">B. </span>
+草酸
+</button>
+<button class="choice" id="138_C" onclick="isTrue(this.id,True138)">
+<span class="choice">C. </span>
+植酸
+</button>
+<button class="choice" id="138_D" onclick="isTrue(this.id,True138)">
+<span class="choice">D. </span>
+鞣酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">63. 膳食中比较实际的促进铁的吸收因素是( )。</div>
+<div class="selection">
+<script>let True139='139_C'</script>
+<button class="choice" id="139_A" onclick="isTrue(this.id,True139)">
+<span class="choice">A. </span>
+某些氨基酸
+</button>
+<button class="choice" id="139_B" onclick="isTrue(this.id,True139)">
+<span class="choice">B. </span>
+单糖
+</button>
+<button class="choice" id="139_C" onclick="isTrue(this.id,True139)">
+<span class="choice">C. </span>
+维生素C和肉类
+</button>
+<button class="choice" id="139_D" onclick="isTrue(this.id,True139)">
+<span class="choice">D. </span>
+豆类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">64. 以下属于优质铁食物来源的是( )</div>
+<div class="selection">
+<script>let True140='140_D'</script>
+<button class="choice" id="140_A" onclick="isTrue(this.id,True140)">
+<span class="choice">A. </span>
+牛奶
+</button>
+<button class="choice" id="140_B" onclick="isTrue(this.id,True140)">
+<span class="choice">B. </span>
+大米
+</button>
+<button class="choice" id="140_C" onclick="isTrue(this.id,True140)">
+<span class="choice">C. </span>
+菠菜
+</button>
+<button class="choice" id="140_D" onclick="isTrue(this.id,True140)">
+<span class="choice">D. </span>
+瘦肉
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">65. 以下属于贫铁食品的是( )</div>
+<div class="selection">
+<script>let True141='141_A'</script>
+<button class="choice" id="141_A" onclick="isTrue(this.id,True141)">
+<span class="choice">A. </span>
+牛奶
+</button>
+<button class="choice" id="141_B" onclick="isTrue(this.id,True141)">
+<span class="choice">B. </span>
+黑木耳
+</button>
+<button class="choice" id="141_C" onclick="isTrue(this.id,True141)">
+<span class="choice">C. </span>
+猪肝
+</button>
+<button class="choice" id="141_D" onclick="isTrue(this.id,True141)">
+<span class="choice">D. </span>
+猪血
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">66. 下列食物中铁吸收率最低的是( )</div>
+<div class="selection">
+<script>let True142='142_A'</script>
+<button class="choice" id="142_A" onclick="isTrue(this.id,True142)">
+<span class="choice">A. </span>
+新鲜蔬菜
+</button>
+<button class="choice" id="142_B" onclick="isTrue(this.id,True142)">
+<span class="choice">B. </span>
+动物肝脏
+</button>
+<button class="choice" id="142_C" onclick="isTrue(this.id,True142)">
+<span class="choice">C. </span>
+动物血
+</button>
+<button class="choice" id="142_D" onclick="isTrue(this.id,True142)">
+<span class="choice">D. </span>
+瘦肉
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">67. 食物中铁缺乏可导致( )。</div>
+<div class="selection">
+<script>let True143='143_C'</script>
+<button class="choice" id="143_A" onclick="isTrue(this.id,True143)">
+<span class="choice">A. </span>
+巨幼红细胞性贫血
+</button>
+<button class="choice" id="143_B" onclick="isTrue(this.id,True143)">
+<span class="choice">B. </span>
+高铁血红蛋白性贫血
+</button>
+<button class="choice" id="143_C" onclick="isTrue(this.id,True143)">
+<span class="choice">C. </span>
+低血红蛋白小细胞性贫血
+</button>
+<button class="choice" id="143_D" onclick="isTrue(this.id,True143)">
+<span class="choice">D. </span>
+再生障碍性贫血
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">68. 我国人群缺铁性贫血严重的主要原因是( )</div>
+<div class="selection">
+<script>let True144='144_B'</script>
+<button class="choice" id="144_A" onclick="isTrue(this.id,True144)">
+<span class="choice">A. </span>
+铁摄入量不足
+</button>
+<button class="choice" id="144_B" onclick="isTrue(this.id,True144)">
+<span class="choice">B. </span>
+铁的主要来源是植物性食物
+</button>
+<button class="choice" id="144_C" onclick="isTrue(this.id,True144)">
+<span class="choice">C. </span>
+食用糖类过多
+</button>
+<button class="choice" id="144_D" onclick="isTrue(this.id,True144)">
+<span class="choice">D. </span>
+食用油脂过高
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">69. 锌在人体内的主要生理功能是( )</div>
+<div class="selection">
+<script>let True145='145_B'</script>
+<button class="choice" id="145_A" onclick="isTrue(this.id,True145)">
+<span class="choice">A. </span>
+参与血红蛋白的组成
+</button>
+<button class="choice" id="145_B" onclick="isTrue(this.id,True145)">
+<span class="choice">B. </span>
+参与多种酶的组成
+</button>
+<button class="choice" id="145_C" onclick="isTrue(this.id,True145)">
+<span class="choice">C. </span>
+参与骨骼和牙齿的组成
+</button>
+<button class="choice" id="145_D" onclick="isTrue(this.id,True145)">
+<span class="choice">D. </span>
+参与甲状腺激素的代谢
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">70. 曾发生于20世纪60年代的“伊朗乡村病”是因为缺乏( )</div>
+<div class="selection">
+<script>let True146='146_C'</script>
+<button class="choice" id="146_A" onclick="isTrue(this.id,True146)">
+<span class="choice">A. </span>
+钙
+</button>
+<button class="choice" id="146_B" onclick="isTrue(this.id,True146)">
+<span class="choice">B. </span>
+硒
+</button>
+<button class="choice" id="146_C" onclick="isTrue(this.id,True146)">
+<span class="choice">C. </span>
+锌
+</button>
+<button class="choice" id="146_D" onclick="isTrue(this.id,True146)">
+<span class="choice">D. </span>
+碘
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">71. 味觉减退或有异食癖可能是由于缺乏( )</div>
+<div class="selection">
+<script>let True147='147_A'</script>
+<button class="choice" id="147_A" onclick="isTrue(this.id,True147)">
+<span class="choice">A. </span>
+锌
+</button>
+<button class="choice" id="147_B" onclick="isTrue(this.id,True147)">
+<span class="choice">B. </span>
+铬
+</button>
+<button class="choice" id="147_C" onclick="isTrue(this.id,True147)">
+<span class="choice">C. </span>
+硒
+</button>
+<button class="choice" id="147_D" onclick="isTrue(this.id,True147)">
+<span class="choice">D. </span>
+钙
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">72. 关于锌缺乏，下列哪种说法不正确。( )</div>
+<div class="selection">
+<script>let True148='148_D'</script>
+<button class="choice" id="148_A" onclick="isTrue(this.id,True148)">
+<span class="choice">A. </span>
+生长停滞
+</button>
+<button class="choice" id="148_B" onclick="isTrue(this.id,True148)">
+<span class="choice">B. </span>
+性幼稚型
+</button>
+<button class="choice" id="148_C" onclick="isTrue(this.id,True148)">
+<span class="choice">C. </span>
+自发性味觉减退
+</button>
+<button class="choice" id="148_D" onclick="isTrue(this.id,True148)">
+<span class="choice">D. </span>
+出血倾向
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">73. 青春期性发育迟缓的原因是缺乏( )</div>
+<div class="selection">
+<script>let True149='149_C'</script>
+<button class="choice" id="149_A" onclick="isTrue(this.id,True149)">
+<span class="choice">A. </span>
+钙
+</button>
+<button class="choice" id="149_B" onclick="isTrue(this.id,True149)">
+<span class="choice">B. </span>
+维生素
+</button>
+<button class="choice" id="149_C" onclick="isTrue(this.id,True149)">
+<span class="choice">C. </span>
+锌
+</button>
+<button class="choice" id="149_D" onclick="isTrue(this.id,True149)">
+<span class="choice">D. </span>
+碘
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">74. 某儿童生长缓慢，不爱吃饭，应为该儿童推荐哪类食物：( )。</div>
+<div class="selection">
+<script>let True150='150_D'</script>
+<button class="choice" id="150_A" onclick="isTrue(this.id,True150)">
+<span class="choice">A. </span>
+水果蔬菜
+</button>
+<button class="choice" id="150_B" onclick="isTrue(this.id,True150)">
+<span class="choice">B. </span>
+发酵食品
+</button>
+<button class="choice" id="150_C" onclick="isTrue(this.id,True150)">
+<span class="choice">C. </span>
+瘦肉
+</button>
+<button class="choice" id="150_D" onclick="isTrue(this.id,True150)">
+<span class="choice">D. </span>
+海产品
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">75. 含锌量最高的食物是</div>
+<div class="selection">
+<script>let True151='151_B'</script>
+<button class="choice" id="151_A" onclick="isTrue(this.id,True151)">
+<span class="choice">A. </span>
+小麦磨成精白粉
+</button>
+<button class="choice" id="151_B" onclick="isTrue(this.id,True151)">
+<span class="choice">B. </span>
+牡蛎
+</button>
+<button class="choice" id="151_C" onclick="isTrue(this.id,True151)">
+<span class="choice">C. </span>
+牛奶及奶制品
+</button>
+<button class="choice" id="151_D" onclick="isTrue(this.id,True151)">
+<span class="choice">D. </span>
+牛、猪、羊肉
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">76. 下列食物含锌最少的是( )</div>
+<div class="selection">
+<script>let True152='152_D'</script>
+<button class="choice" id="152_A" onclick="isTrue(this.id,True152)">
+<span class="choice">A. </span>
+畜肉类
+</button>
+<button class="choice" id="152_B" onclick="isTrue(this.id,True152)">
+<span class="choice">B. </span>
+海产品
+</button>
+<button class="choice" id="152_C" onclick="isTrue(this.id,True152)">
+<span class="choice">C. </span>
+禽类
+</button>
+<button class="choice" id="152_D" onclick="isTrue(this.id,True152)">
+<span class="choice">D. </span>
+蔬菜水果
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">77. 某儿童因抽搐而住院治疗，检查发现患童有手足镯，应为该儿童选择哪种食物( )</div>
+<div class="selection">
+<script>let True153='153_C'</script>
+<button class="choice" id="153_A" onclick="isTrue(this.id,True153)">
+<span class="choice">A. </span>
+瘦肉
+</button>
+<button class="choice" id="153_B" onclick="isTrue(this.id,True153)">
+<span class="choice">B. </span>
+蔬菜水果
+</button>
+<button class="choice" id="153_C" onclick="isTrue(this.id,True153)">
+<span class="choice">C. </span>
+牛奶
+</button>
+<button class="choice" id="153_D" onclick="isTrue(this.id,True153)">
+<span class="choice">D. </span>
+海带
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">78. 钙参与凝血，是因为：( )。</div>
+<div class="selection">
+<script>let True154='154_D'</script>
+<button class="choice" id="154_A" onclick="isTrue(this.id,True154)">
+<span class="choice">A. </span>
+钙质坚硬，可与凝血纤维蛋白结合，使凝血块更牢固
+</button>
+<button class="choice" id="154_B" onclick="isTrue(this.id,True154)">
+<span class="choice">B. </span>
+钙可激活凝血酶
+</button>
+<button class="choice" id="154_C" onclick="isTrue(this.id,True154)">
+<span class="choice">C. </span>
+钙是凝血酶的活性基团
+</button>
+<button class="choice" id="154_D" onclick="isTrue(this.id,True154)">
+<span class="choice">D. </span>
+钙是凝血因子
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">79. 食物中钙的利用情况会影响磷的吸收，当钙利用充分时，磷的吸收( )。</div>
+<div class="selection">
+<script>let True155='155_C'</script>
+<button class="choice" id="155_A" onclick="isTrue(this.id,True155)">
+<span class="choice">A. </span>
+不变
+</button>
+<button class="choice" id="155_B" onclick="isTrue(this.id,True155)">
+<span class="choice">B. </span>
+减少
+</button>
+<button class="choice" id="155_C" onclick="isTrue(this.id,True155)">
+<span class="choice">C. </span>
+增加
+</button>
+<button class="choice" id="155_D" onclick="isTrue(this.id,True155)">
+<span class="choice">D. </span>
+先减少后增加
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">80. 对钙吸收有利的因素是( )</div>
+<div class="selection">
+<script>let True156='156_B'</script>
+<button class="choice" id="156_A" onclick="isTrue(this.id,True156)">
+<span class="choice">A. </span>
+饱和脂肪酸
+</button>
+<button class="choice" id="156_B" onclick="isTrue(this.id,True156)">
+<span class="choice">B. </span>
+维生素D
+</button>
+<button class="choice" id="156_C" onclick="isTrue(this.id,True156)">
+<span class="choice">C. </span>
+草酸
+</button>
+<button class="choice" id="156_D" onclick="isTrue(this.id,True156)">
+<span class="choice">D. </span>
+维生素E
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">81. 下列食物中含钙最高的是( )</div>
+<div class="selection">
+<script>let True157='157_A'</script>
+<button class="choice" id="157_A" onclick="isTrue(this.id,True157)">
+<span class="choice">A. </span>
+虾皮
+</button>
+<button class="choice" id="157_B" onclick="isTrue(this.id,True157)">
+<span class="choice">B. </span>
+菠菜
+</button>
+<button class="choice" id="157_C" onclick="isTrue(this.id,True157)">
+<span class="choice">C. </span>
+竹笋
+</button>
+<button class="choice" id="157_D" onclick="isTrue(this.id,True157)">
+<span class="choice">D. </span>
+茭白
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">82. 谷胱甘肽过氧化物酶的重要组成成分是( )</div>
+<div class="selection">
+<script>let True158='158_A'</script>
+<button class="choice" id="158_A" onclick="isTrue(this.id,True158)">
+<span class="choice">A. </span>
+硒
+</button>
+<button class="choice" id="158_B" onclick="isTrue(this.id,True158)">
+<span class="choice">B. </span>
+铁
+</button>
+<button class="choice" id="158_C" onclick="isTrue(this.id,True158)">
+<span class="choice">C. </span>
+铜
+</button>
+<button class="choice" id="158_D" onclick="isTrue(this.id,True158)">
+<span class="choice">D. </span>
+锌
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">83. ( )对维持心脏功能很重要，同时与维生素E合作能加强清除自由基、抗氧化、防衰老的作用。</div>
+<div class="selection">
+<script>let True159='159_D'</script>
+<button class="choice" id="159_A" onclick="isTrue(this.id,True159)">
+<span class="choice">A. </span>
+铜
+</button>
+<button class="choice" id="159_B" onclick="isTrue(this.id,True159)">
+<span class="choice">B. </span>
+碘
+</button>
+<button class="choice" id="159_C" onclick="isTrue(this.id,True159)">
+<span class="choice">C. </span>
+锌
+</button>
+<button class="choice" id="159_D" onclick="isTrue(this.id,True159)">
+<span class="choice">D. </span>
+硒
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">84. 缺乏会导致克山病的矿物质是( )。</div>
+<div class="selection">
+<script>let True160='160_D'</script>
+<button class="choice" id="160_A" onclick="isTrue(this.id,True160)">
+<span class="choice">A. </span>
+镍
+</button>
+<button class="choice" id="160_B" onclick="isTrue(this.id,True160)">
+<span class="choice">B. </span>
+锰
+</button>
+<button class="choice" id="160_C" onclick="isTrue(this.id,True160)">
+<span class="choice">C. </span>
+硼
+</button>
+<button class="choice" id="160_D" onclick="isTrue(this.id,True160)">
+<span class="choice">D. </span>
+硒
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">85. ( )可以清除体内的自由基以防止衰老。</div>
+<div class="selection">
+<script>let True161='161_B'</script>
+<button class="choice" id="161_A" onclick="isTrue(this.id,True161)">
+<span class="choice">A. </span>
+铁
+</button>
+<button class="choice" id="161_B" onclick="isTrue(this.id,True161)">
+<span class="choice">B. </span>
+硒
+</button>
+<button class="choice" id="161_C" onclick="isTrue(this.id,True161)">
+<span class="choice">C. </span>
+钙
+</button>
+<button class="choice" id="161_D" onclick="isTrue(this.id,True161)">
+<span class="choice">D. </span>
+铜
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">86. 海带、紫菜等富含碘，常食可预防( ) <span class="warning-badge">⚠ 原题库答案有误：碘缺乏不会导致夜盲症，四个选项均非正确答案（碘缺乏应导致甲状腺肿/地克病）</span></div>
+<div class="selection">
+<script>let True162='ans_162_none'</script>
+<button class="choice" id="162_A" onclick="isTrue(this.id,True162)">
+<span class="choice">A. </span>
+侏儒症
+</button>
+<button class="choice" id="162_B" onclick="isTrue(this.id,True162)">
+<span class="choice">B. </span>
+克山病
+</button>
+<button class="choice" id="162_C" onclick="isTrue(this.id,True162)">
+<span class="choice">C. </span>
+佝偻病
+</button>
+<button class="choice" id="162_D" onclick="isTrue(this.id,True162)">
+<span class="choice">D. </span>
+夜盲症
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">87. 海带、紫菜等含碘，常食可预防( )</div>
+<div class="selection">
+<script>let True163='163_D'</script>
+<button class="choice" id="163_A" onclick="isTrue(this.id,True163)">
+<span class="choice">A. </span>
+夜盲症
+</button>
+<button class="choice" id="163_B" onclick="isTrue(this.id,True163)">
+<span class="choice">B. </span>
+克山病
+</button>
+<button class="choice" id="163_C" onclick="isTrue(this.id,True163)">
+<span class="choice">C. </span>
+佝偻病
+</button>
+<button class="choice" id="163_D" onclick="isTrue(this.id,True163)">
+<span class="choice">D. </span>
+地克病
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">88. 成年人缺碘会发生( )</div>
+<div class="selection">
+<script>let True164='164_B'</script>
+<button class="choice" id="164_A" onclick="isTrue(this.id,True164)">
+<span class="choice">A. </span>
+克汀病
+</button>
+<button class="choice" id="164_B" onclick="isTrue(this.id,True164)">
+<span class="choice">B. </span>
+甲状腺肿
+</button>
+<button class="choice" id="164_C" onclick="isTrue(this.id,True164)">
+<span class="choice">C. </span>
+夜盲症
+</button>
+<button class="choice" id="164_D" onclick="isTrue(this.id,True164)">
+<span class="choice">D. </span>
+脊柱裂
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">89. 克汀病发生的原因是因为胎儿或儿童生长发育期间缺乏( )</div>
+<div class="selection">
+<script>let True165='165_D'</script>
+<button class="choice" id="165_A" onclick="isTrue(this.id,True165)">
+<span class="choice">A. </span>
+钙
+</button>
+<button class="choice" id="165_B" onclick="isTrue(this.id,True165)">
+<span class="choice">B. </span>
+硒
+</button>
+<button class="choice" id="165_C" onclick="isTrue(this.id,True165)">
+<span class="choice">C. </span>
+铁
+</button>
+<button class="choice" id="165_D" onclick="isTrue(this.id,True165)">
+<span class="choice">D. </span>
+碘
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">90. 增加膳食中碘摄入量以预防地方性碘缺乏病，通常采用的方法是( )</div>
+<div class="selection">
+<script>let True166='166_D'</script>
+<button class="choice" id="166_A" onclick="isTrue(this.id,True166)">
+<span class="choice">A. </span>
+碘强化饼干
+</button>
+<button class="choice" id="166_B" onclick="isTrue(this.id,True166)">
+<span class="choice">B. </span>
+碘强化酱油
+</button>
+<button class="choice" id="166_C" onclick="isTrue(this.id,True166)">
+<span class="choice">C. </span>
+加碘大米
+</button>
+<button class="choice" id="166_D" onclick="isTrue(this.id,True166)">
+<span class="choice">D. </span>
+加碘食盐
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">91. ( )是体内葡萄糖耐量因子的重要组成成分，能增强胰岛素的作用。</div>
+<div class="selection">
+<script>let True167='167_B'</script>
+<button class="choice" id="167_A" onclick="isTrue(this.id,True167)">
+<span class="choice">A. </span>
+锰
+</button>
+<button class="choice" id="167_B" onclick="isTrue(this.id,True167)">
+<span class="choice">B. </span>
+铬
+</button>
+<button class="choice" id="167_C" onclick="isTrue(this.id,True167)">
+<span class="choice">C. </span>
+硼
+</button>
+<button class="choice" id="167_D" onclick="isTrue(this.id,True167)">
+<span class="choice">D. </span>
+硒
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">92. 水的生理功能不包括( )</div>
+<div class="selection">
+<script>let True168='168_D'</script>
+<button class="choice" id="168_A" onclick="isTrue(this.id,True168)">
+<span class="choice">A. </span>
+参与人体构造
+</button>
+<button class="choice" id="168_B" onclick="isTrue(this.id,True168)">
+<span class="choice">B. </span>
+调节体温
+</button>
+<button class="choice" id="168_C" onclick="isTrue(this.id,True168)">
+<span class="choice">C. </span>
+润滑功能
+</button>
+<button class="choice" id="168_D" onclick="isTrue(this.id,True168)">
+<span class="choice">D. </span>
+提供能量
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">93. 谷类食物中矿物质含量最高的是( )</div>
+<div class="selection">
+<script>let True169='169_C'</script>
+<button class="choice" id="169_A" onclick="isTrue(this.id,True169)">
+<span class="choice">A. </span>
+镁
+</button>
+<button class="choice" id="169_B" onclick="isTrue(this.id,True169)">
+<span class="choice">B. </span>
+钙
+</button>
+<button class="choice" id="169_C" onclick="isTrue(this.id,True169)">
+<span class="choice">C. </span>
+磷
+</button>
+<button class="choice" id="169_D" onclick="isTrue(this.id,True169)">
+<span class="choice">D. </span>
+铁
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">94. 以下食品类别中营养素密度最高的是( )</div>
+<div class="selection">
+<script>let True170='170_D'</script>
+<button class="choice" id="170_A" onclick="isTrue(this.id,True170)">
+<span class="choice">A. </span>
+甜饮料
+</button>
+<button class="choice" id="170_B" onclick="isTrue(this.id,True170)">
+<span class="choice">B. </span>
+酒类
+</button>
+<button class="choice" id="170_C" onclick="isTrue(this.id,True170)">
+<span class="choice">C. </span>
+动物油脂
+</button>
+<button class="choice" id="170_D" onclick="isTrue(this.id,True170)">
+<span class="choice">D. </span>
+绿叶蔬菜
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">95. 以下含蛋白质相对较丰富的蔬菜是( )</div>
+<div class="selection">
+<script>let True171='171_B'</script>
+<button class="choice" id="171_A" onclick="isTrue(this.id,True171)">
+<span class="choice">A. </span>
+木耳菜
+</button>
+<button class="choice" id="171_B" onclick="isTrue(this.id,True171)">
+<span class="choice">B. </span>
+香菇
+</button>
+<button class="choice" id="171_C" onclick="isTrue(this.id,True171)">
+<span class="choice">C. </span>
+菠菜
+</button>
+<button class="choice" id="171_D" onclick="isTrue(this.id,True171)">
+<span class="choice">D. </span>
+萝卜
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">96. 玉米蛋白质中含量较高的氨基酸是( )</div>
+<div class="selection">
+<script>let True172='172_A'</script>
+<button class="choice" id="172_A" onclick="isTrue(this.id,True172)">
+<span class="choice">A. </span>
+谷氨酸
+</button>
+<button class="choice" id="172_B" onclick="isTrue(this.id,True172)">
+<span class="choice">B. </span>
+赖氨酸
+</button>
+<button class="choice" id="172_C" onclick="isTrue(this.id,True172)">
+<span class="choice">C. </span>
+色氨酸
+</button>
+<button class="choice" id="172_D" onclick="isTrue(this.id,True172)">
+<span class="choice">D. </span>
+苏氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">97. 蔬菜中不含有的维生素是( )</div>
+<div class="selection">
+<script>let True173='173_D'</script>
+<button class="choice" id="173_A" onclick="isTrue(this.id,True173)">
+<span class="choice">A. </span>
+维生素C
+</button>
+<button class="choice" id="173_B" onclick="isTrue(this.id,True173)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="173_C" onclick="isTrue(this.id,True173)">
+<span class="choice">C. </span>
+维生素B1
+</button>
+<button class="choice" id="173_D" onclick="isTrue(this.id,True173)">
+<span class="choice">D. </span>
+维生素D
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">98. 从蛋白质的角度来说，以下营养价值相对较低的食物是( )</div>
+<div class="selection">
+<script>let True174='174_A'</script>
+<button class="choice" id="174_A" onclick="isTrue(this.id,True174)">
+<span class="choice">A. </span>
+苹果
+</button>
+<button class="choice" id="174_B" onclick="isTrue(this.id,True174)">
+<span class="choice">B. </span>
+猪肉
+</button>
+<button class="choice" id="174_C" onclick="isTrue(this.id,True174)">
+<span class="choice">C. </span>
+牛奶
+</button>
+<button class="choice" id="174_D" onclick="isTrue(this.id,True174)">
+<span class="choice">D. </span>
+鸡蛋
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">99. 奶类蛋白质含有丰富的( ), 是谷类食物良好的天然互补食品。</div>
+<div class="selection">
+<script>let True175='175_B'</script>
+<button class="choice" id="175_A" onclick="isTrue(this.id,True175)">
+<span class="choice">A. </span>
+氨基酸
+</button>
+<button class="choice" id="175_B" onclick="isTrue(this.id,True175)">
+<span class="choice">B. </span>
+赖氨酸
+</button>
+<button class="choice" id="175_C" onclick="isTrue(this.id,True175)">
+<span class="choice">C. </span>
+无机盐
+</button>
+<button class="choice" id="175_D" onclick="isTrue(this.id,True175)">
+<span class="choice">D. </span>
+脂肪
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">100. 我国传统食品以( )为主，虽然有缺点但也提供了足够的能量、碳水化合物、纤维等。</div>
+<div class="selection">
+<script>let True176='176_B'</script>
+<button class="choice" id="176_A" onclick="isTrue(this.id,True176)">
+<span class="choice">A. </span>
+肉类
+</button>
+<button class="choice" id="176_B" onclick="isTrue(this.id,True176)">
+<span class="choice">B. </span>
+谷类
+</button>
+<button class="choice" id="176_C" onclick="isTrue(this.id,True176)">
+<span class="choice">C. </span>
+禽类
+</button>
+<button class="choice" id="176_D" onclick="isTrue(this.id,True176)">
+<span class="choice">D. </span>
+蛋类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">101. 谷类、薯类是我国膳食能量的主要来源，但其主要的缺陷是缺乏( )。</div>
+<div class="selection">
+<script>let True177='177_B'</script>
+<button class="choice" id="177_A" onclick="isTrue(this.id,True177)">
+<span class="choice">A. </span>
+脂肪
+</button>
+<button class="choice" id="177_B" onclick="isTrue(this.id,True177)">
+<span class="choice">B. </span>
+优质蛋白质
+</button>
+<button class="choice" id="177_C" onclick="isTrue(this.id,True177)">
+<span class="choice">C. </span>
+碳水化合物
+</button>
+<button class="choice" id="177_D" onclick="isTrue(this.id,True177)">
+<span class="choice">D. </span>
+维生素
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">102. 猪肉中的限制性氨基酸为:( )。</div>
+<div class="selection">
+<script>let True178='178_B'</script>
+<button class="choice" id="178_A" onclick="isTrue(this.id,True178)">
+<span class="choice">A. </span>
+赖氨酸
+</button>
+<button class="choice" id="178_B" onclick="isTrue(this.id,True178)">
+<span class="choice">B. </span>
+蛋氨酸
+</button>
+<button class="choice" id="178_C" onclick="isTrue(this.id,True178)">
+<span class="choice">C. </span>
+亮氨酸
+</button>
+<button class="choice" id="178_D" onclick="isTrue(this.id,True178)">
+<span class="choice">D. </span>
+异亮氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">103. 粮谷类食品中的第一限制性氨基酸是( )。</div>
+<div class="selection">
+<script>let True179='179_D'</script>
+<button class="choice" id="179_A" onclick="isTrue(this.id,True179)">
+<span class="choice">A. </span>
+色氨酸
+</button>
+<button class="choice" id="179_B" onclick="isTrue(this.id,True179)">
+<span class="choice">B. </span>
+蛋氨酸
+</button>
+<button class="choice" id="179_C" onclick="isTrue(this.id,True179)">
+<span class="choice">C. </span>
+苯丙氨酸
+</button>
+<button class="choice" id="179_D" onclick="isTrue(this.id,True179)">
+<span class="choice">D. </span>
+赖氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">104. 所有谷类食物均不含有的维生素是( )</div>
+<div class="selection">
+<script>let True180='180_B'</script>
+<button class="choice" id="180_A" onclick="isTrue(this.id,True180)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="180_B" onclick="isTrue(this.id,True180)">
+<span class="choice">B. </span>
+维生素C
+</button>
+<button class="choice" id="180_C" onclick="isTrue(this.id,True180)">
+<span class="choice">C. </span>
+维生素PP
+</button>
+<button class="choice" id="180_D" onclick="isTrue(this.id,True180)">
+<span class="choice">D. </span>
+维生素E
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">105. 我国居民膳食蛋白质的主要来源是( )</div>
+<div class="selection">
+<script>let True181='181_A'</script>
+<button class="choice" id="181_A" onclick="isTrue(this.id,True181)">
+<span class="choice">A. </span>
+谷类
+</button>
+<button class="choice" id="181_B" onclick="isTrue(this.id,True181)">
+<span class="choice">B. </span>
+豆类
+</button>
+<button class="choice" id="181_C" onclick="isTrue(this.id,True181)">
+<span class="choice">C. </span>
+肉类
+</button>
+<button class="choice" id="181_D" onclick="isTrue(this.id,True181)">
+<span class="choice">D. </span>
+蛋类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">106. 大米过分淘洗容易引起损失的营养素是( )</div>
+<div class="selection">
+<script>let True182='182_B'</script>
+<button class="choice" id="182_A" onclick="isTrue(this.id,True182)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="182_B" onclick="isTrue(this.id,True182)">
+<span class="choice">B. </span>
+B族维生素
+</button>
+<button class="choice" id="182_C" onclick="isTrue(this.id,True182)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="182_D" onclick="isTrue(this.id,True182)">
+<span class="choice">D. </span>
+维生素E
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">107. 大米淘洗时，营养素损失最多的是( )</div>
+<div class="selection">
+<script>let True183='183_B'</script>
+<button class="choice" id="183_A" onclick="isTrue(this.id,True183)">
+<span class="choice">A. </span>
+蛋白质
+</button>
+<button class="choice" id="183_B" onclick="isTrue(this.id,True183)">
+<span class="choice">B. </span>
+无机盐
+</button>
+<button class="choice" id="183_C" onclick="isTrue(this.id,True183)">
+<span class="choice">C. </span>
+脂肪
+</button>
+<button class="choice" id="183_D" onclick="isTrue(this.id,True183)">
+<span class="choice">D. </span>
+糖类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">108. 长期食用精白米等精制食品时，易患的营养缺乏病是( )</div>
+<div class="selection">
+<script>let True184='184_B'</script>
+<button class="choice" id="184_A" onclick="isTrue(this.id,True184)">
+<span class="choice">A. </span>
+干眼病
+</button>
+<button class="choice" id="184_B" onclick="isTrue(this.id,True184)">
+<span class="choice">B. </span>
+脚气病
+</button>
+<button class="choice" id="184_C" onclick="isTrue(this.id,True184)">
+<span class="choice">C. </span>
+癞皮病
+</button>
+<button class="choice" id="184_D" onclick="isTrue(this.id,True184)">
+<span class="choice">D. </span>
+佝偻病
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">109. 乳糖不耐症人群适宜选用的奶制品是( )</div>
+<div class="selection">
+<script>let True185='185_B'</script>
+<button class="choice" id="185_A" onclick="isTrue(this.id,True185)">
+<span class="choice">A. </span>
+鲜牛奶
+</button>
+<button class="choice" id="185_B" onclick="isTrue(this.id,True185)">
+<span class="choice">B. </span>
+酸奶
+</button>
+<button class="choice" id="185_C" onclick="isTrue(this.id,True185)">
+<span class="choice">C. </span>
+奶粉
+</button>
+<button class="choice" id="185_D" onclick="isTrue(this.id,True185)">
+<span class="choice">D. </span>
+炼乳
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">110. 以下饮料中，营养价值较高的是( )</div>
+<div class="selection">
+<script>let True186='186_D'</script>
+<button class="choice" id="186_A" onclick="isTrue(this.id,True186)">
+<span class="choice">A. </span>
+碳酸饮料
+</button>
+<button class="choice" id="186_B" onclick="isTrue(this.id,True186)">
+<span class="choice">B. </span>
+果汁饮料
+</button>
+<button class="choice" id="186_C" onclick="isTrue(this.id,True186)">
+<span class="choice">C. </span>
+茶饮料
+</button>
+<button class="choice" id="186_D" onclick="isTrue(this.id,True186)">
+<span class="choice">D. </span>
+豆奶
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">111. 含类胡萝卜素丰富的食物是( )</div>
+<div class="selection">
+<script>let True187='187_A'</script>
+<button class="choice" id="187_A" onclick="isTrue(this.id,True187)">
+<span class="choice">A. </span>
+菠菜
+</button>
+<button class="choice" id="187_B" onclick="isTrue(this.id,True187)">
+<span class="choice">B. </span>
+马铃薯
+</button>
+<button class="choice" id="187_C" onclick="isTrue(this.id,True187)">
+<span class="choice">C. </span>
+白菜
+</button>
+<button class="choice" id="187_D" onclick="isTrue(this.id,True187)">
+<span class="choice">D. </span>
+黄瓜
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">112. 下列蔬菜所含类胡萝卜素最丰富的是( )</div>
+<div class="selection">
+<script>let True188='188_A'</script>
+<button class="choice" id="188_A" onclick="isTrue(this.id,True188)">
+<span class="choice">A. </span>
+红心红薯
+</button>
+<button class="choice" id="188_B" onclick="isTrue(this.id,True188)">
+<span class="choice">B. </span>
+苦瓜
+</button>
+<button class="choice" id="188_C" onclick="isTrue(this.id,True188)">
+<span class="choice">C. </span>
+白菜
+</button>
+<button class="choice" id="188_D" onclick="isTrue(this.id,True188)">
+<span class="choice">D. </span>
+圆白菜
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">113. 西红柿在常温贮藏中最易损失的是( )</div>
+<div class="selection">
+<script>let True189='189_D'</script>
+<button class="choice" id="189_A" onclick="isTrue(this.id,True189)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="189_B" onclick="isTrue(this.id,True189)">
+<span class="choice">B. </span>
+维生素E
+</button>
+<button class="choice" id="189_C" onclick="isTrue(this.id,True189)">
+<span class="choice">C. </span>
+胡萝卜素
+</button>
+<button class="choice" id="189_D" onclick="isTrue(this.id,True189)">
+<span class="choice">D. </span>
+维生素C
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">114. 以下含有维生素B12的豆制品是( )</div>
+<div class="selection">
+<script>let True190='190_D'</script>
+<button class="choice" id="190_A" onclick="isTrue(this.id,True190)">
+<span class="choice">A. </span>
+豆浆
+</button>
+<button class="choice" id="190_B" onclick="isTrue(this.id,True190)">
+<span class="choice">B. </span>
+豆腐
+</button>
+<button class="choice" id="190_C" onclick="isTrue(this.id,True190)">
+<span class="choice">C. </span>
+豆干
+</button>
+<button class="choice" id="190_D" onclick="isTrue(this.id,True190)">
+<span class="choice">D. </span>
+豆腐乳
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">115. 以下豆制品中钙含量最低的是( )</div>
+<div class="selection">
+<script>let True191='191_D'</script>
+<button class="choice" id="191_A" onclick="isTrue(this.id,True191)">
+<span class="choice">A. </span>
+白腐乳
+</button>
+<button class="choice" id="191_B" onclick="isTrue(this.id,True191)">
+<span class="choice">B. </span>
+豆腐干
+</button>
+<button class="choice" id="191_C" onclick="isTrue(this.id,True191)">
+<span class="choice">C. </span>
+豆豉
+</button>
+<button class="choice" id="191_D" onclick="isTrue(this.id,True191)">
+<span class="choice">D. </span>
+内酯豆腐
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">116. 大豆中可以被人体利用的糖类是( )</div>
+<div class="selection">
+<script>let True192='192_D'</script>
+<button class="choice" id="192_A" onclick="isTrue(this.id,True192)">
+<span class="choice">A. </span>
+棉籽糖
+</button>
+<button class="choice" id="192_B" onclick="isTrue(this.id,True192)">
+<span class="choice">B. </span>
+水苏糖
+</button>
+<button class="choice" id="192_C" onclick="isTrue(this.id,True192)">
+<span class="choice">C. </span>
+阿拉伯半乳聚糖
+</button>
+<button class="choice" id="192_D" onclick="isTrue(this.id,True192)">
+<span class="choice">D. </span>
+蔗糖
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">117. 大豆中能促进人体肠道内双歧杆菌增殖的活性物质是( )</div>
+<div class="selection">
+<script>let True193='193_D'</script>
+<button class="choice" id="193_A" onclick="isTrue(this.id,True193)">
+<span class="choice">A. </span>
+活性肽
+</button>
+<button class="choice" id="193_B" onclick="isTrue(this.id,True193)">
+<span class="choice">B. </span>
+大豆磷脂
+</button>
+<button class="choice" id="193_C" onclick="isTrue(this.id,True193)">
+<span class="choice">C. </span>
+大豆异黄酮
+</button>
+<button class="choice" id="193_D" onclick="isTrue(this.id,True193)">
+<span class="choice">D. </span>
+大豆低聚糖
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">118. 大豆中含有影响人体对无机盐吸收的( )</div>
+<div class="selection">
+<script>let True194='194_A'</script>
+<button class="choice" id="194_A" onclick="isTrue(this.id,True194)">
+<span class="choice">A. </span>
+植酸
+</button>
+<button class="choice" id="194_B" onclick="isTrue(this.id,True194)">
+<span class="choice">B. </span>
+鞣酸
+</button>
+<button class="choice" id="194_C" onclick="isTrue(this.id,True194)">
+<span class="choice">C. </span>
+抗坏血酸
+</button>
+<button class="choice" id="194_D" onclick="isTrue(this.id,True194)">
+<span class="choice">D. </span>
+醋酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">119. 蛋白质的质和量均较高的豆类品种是( )</div>
+<div class="selection">
+<script>let True195='195_A'</script>
+<button class="choice" id="195_A" onclick="isTrue(this.id,True195)">
+<span class="choice">A. </span>
+大豆
+</button>
+<button class="choice" id="195_B" onclick="isTrue(this.id,True195)">
+<span class="choice">B. </span>
+绿豆
+</button>
+<button class="choice" id="195_C" onclick="isTrue(this.id,True195)">
+<span class="choice">C. </span>
+赤小豆
+</button>
+<button class="choice" id="195_D" onclick="isTrue(this.id,True195)">
+<span class="choice">D. </span>
+豌豆
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">120. 以下食物中氨基酸组成最优的是( )。</div>
+<div class="selection">
+<script>let True196='196_D'</script>
+<button class="choice" id="196_A" onclick="isTrue(this.id,True196)">
+<span class="choice">A. </span>
+鱼肉
+</button>
+<button class="choice" id="196_B" onclick="isTrue(this.id,True196)">
+<span class="choice">B. </span>
+牛肉
+</button>
+<button class="choice" id="196_C" onclick="isTrue(this.id,True196)">
+<span class="choice">C. </span>
+大豆
+</button>
+<button class="choice" id="196_D" onclick="isTrue(this.id,True196)">
+<span class="choice">D. </span>
+奶酪
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">121. 下列蛋白质含量最丰富的食物是( )</div>
+<div class="selection">
+<script>let True197='197_B'</script>
+<button class="choice" id="197_A" onclick="isTrue(this.id,True197)">
+<span class="choice">A. </span>
+花生
+</button>
+<button class="choice" id="197_B" onclick="isTrue(this.id,True197)">
+<span class="choice">B. </span>
+大豆
+</button>
+<button class="choice" id="197_C" onclick="isTrue(this.id,True197)">
+<span class="choice">C. </span>
+芹菜
+</button>
+<button class="choice" id="197_D" onclick="isTrue(this.id,True197)">
+<span class="choice">D. </span>
+番茄
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">122. 谷类、豆类及其制品均不能提供的营养素是( )</div>
+<div class="selection">
+<script>let True198='198_A'</script>
+<button class="choice" id="198_A" onclick="isTrue(this.id,True198)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="198_B" onclick="isTrue(this.id,True198)">
+<span class="choice">B. </span>
+维生素Bl
+</button>
+<button class="choice" id="198_C" onclick="isTrue(this.id,True198)">
+<span class="choice">C. </span>
+维生素B2
+</button>
+<button class="choice" id="198_D" onclick="isTrue(this.id,True198)">
+<span class="choice">D. </span>
+烟酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">123. 以下肉类食品中蛋白质含量最低的是( )</div>
+<div class="selection">
+<script>let True199='199_A'</script>
+<button class="choice" id="199_A" onclick="isTrue(this.id,True199)">
+<span class="choice">A. </span>
+猪肉
+</button>
+<button class="choice" id="199_B" onclick="isTrue(this.id,True199)">
+<span class="choice">B. </span>
+牛肉
+</button>
+<button class="choice" id="199_C" onclick="isTrue(this.id,True199)">
+<span class="choice">C. </span>
+羊肉
+</button>
+<button class="choice" id="199_D" onclick="isTrue(this.id,True199)">
+<span class="choice">D. </span>
+兔肉
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">124. 蔬菜中不含有 的维生素是( )</div>
+<div class="selection">
+<script>let True200='200_D'</script>
+<button class="choice" id="200_A" onclick="isTrue(this.id,True200)">
+<span class="choice">A. </span>
+维生素B1
+</button>
+<button class="choice" id="200_B" onclick="isTrue(this.id,True200)">
+<span class="choice">B. </span>
+维生素B2
+</button>
+<button class="choice" id="200_C" onclick="isTrue(this.id,True200)">
+<span class="choice">C. </span>
+维生素B6
+</button>
+<button class="choice" id="200_D" onclick="isTrue(this.id,True200)">
+<span class="choice">D. </span>
+维生素B12
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">125. 深色鱼类含有大量婴幼儿特有的必需氨基酸，它是( )</div>
+<div class="selection">
+<script>let True201='201_A'</script>
+<button class="choice" id="201_A" onclick="isTrue(this.id,True201)">
+<span class="choice">A. </span>
+组氨酸
+</button>
+<button class="choice" id="201_B" onclick="isTrue(this.id,True201)">
+<span class="choice">B. </span>
+赖氨酸
+</button>
+<button class="choice" id="201_C" onclick="isTrue(this.id,True201)">
+<span class="choice">C. </span>
+蛋氨酸
+</button>
+<button class="choice" id="201_D" onclick="isTrue(this.id,True201)">
+<span class="choice">D. </span>
+缬氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">126. 以下不属于油籽类坚果的是( )</div>
+<div class="selection">
+<script>let True202='202_B'</script>
+<button class="choice" id="202_A" onclick="isTrue(this.id,True202)">
+<span class="choice">A. </span>
+西瓜子
+</button>
+<button class="choice" id="202_B" onclick="isTrue(this.id,True202)">
+<span class="choice">B. </span>
+银杏
+</button>
+<button class="choice" id="202_C" onclick="isTrue(this.id,True202)">
+<span class="choice">C. </span>
+杏仁
+</button>
+<button class="choice" id="202_D" onclick="isTrue(this.id,True202)">
+<span class="choice">D. </span>
+南瓜子
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">127. 以下食物中胆固醇含量最高的是( )</div>
+<div class="selection">
+<script>let True203='203_A'</script>
+<button class="choice" id="203_A" onclick="isTrue(this.id,True203)">
+<span class="choice">A. </span>
+猪脑
+</button>
+<button class="choice" id="203_B" onclick="isTrue(this.id,True203)">
+<span class="choice">B. </span>
+猪心
+</button>
+<button class="choice" id="203_C" onclick="isTrue(this.id,True203)">
+<span class="choice">C. </span>
+猪肝
+</button>
+<button class="choice" id="203_D" onclick="isTrue(this.id,True203)">
+<span class="choice">D. </span>
+猪里脊肉
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">128. 以下食物中胆固醇含量最低的是( )</div>
+<div class="selection">
+<script>let True204='204_D'</script>
+<button class="choice" id="204_A" onclick="isTrue(this.id,True204)">
+<span class="choice">A. </span>
+猪肝
+</button>
+<button class="choice" id="204_B" onclick="isTrue(this.id,True204)">
+<span class="choice">B. </span>
+猪脑
+</button>
+<button class="choice" id="204_C" onclick="isTrue(this.id,True204)">
+<span class="choice">C. </span>
+蛋黄
+</button>
+<button class="choice" id="204_D" onclick="isTrue(this.id,True204)">
+<span class="choice">D. </span>
+花生
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">129. 海洋软体动物所含有的具有特殊保健作用的非蛋白氨基酸是( )</div>
+<div class="selection">
+<script>let True205='205_C'</script>
+<button class="choice" id="205_A" onclick="isTrue(this.id,True205)">
+<span class="choice">A. </span>
+半胱氨酸
+</button>
+<button class="choice" id="205_B" onclick="isTrue(this.id,True205)">
+<span class="choice">B. </span>
+酪氨酸
+</button>
+<button class="choice" id="205_C" onclick="isTrue(this.id,True205)">
+<span class="choice">C. </span>
+牛磺酸
+</button>
+<button class="choice" id="205_D" onclick="isTrue(this.id,True205)">
+<span class="choice">D. </span>
+组氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">130. 以下油脂中多不饱和脂肪酸含量最高的是( )</div>
+<div class="selection">
+<script>let True206='206_D'</script>
+<button class="choice" id="206_A" onclick="isTrue(this.id,True206)">
+<span class="choice">A. </span>
+猪油
+</button>
+<button class="choice" id="206_B" onclick="isTrue(this.id,True206)">
+<span class="choice">B. </span>
+黄油
+</button>
+<button class="choice" id="206_C" onclick="isTrue(this.id,True206)">
+<span class="choice">C. </span>
+椰子油
+</button>
+<button class="choice" id="206_D" onclick="isTrue(this.id,True206)">
+<span class="choice">D. </span>
+葵花子油
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">131. 奶酪中的蛋白质大部分为( )</div>
+<div class="selection">
+<script>let True207='207_A'</script>
+<button class="choice" id="207_A" onclick="isTrue(this.id,True207)">
+<span class="choice">A. </span>
+酪蛋白
+</button>
+<button class="choice" id="207_B" onclick="isTrue(this.id,True207)">
+<span class="choice">B. </span>
+乳清蛋白
+</button>
+<button class="choice" id="207_C" onclick="isTrue(this.id,True207)">
+<span class="choice">C. </span>
+乳铁蛋白
+</button>
+<button class="choice" id="207_D" onclick="isTrue(this.id,True207)">
+<span class="choice">D. </span>
+乳球蛋白
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">132. 牛奶中天然存在的糖类主要有( )</div>
+<div class="selection">
+<script>let True208='208_C'</script>
+<button class="choice" id="208_A" onclick="isTrue(this.id,True208)">
+<span class="choice">A. </span>
+半乳糖
+</button>
+<button class="choice" id="208_B" onclick="isTrue(this.id,True208)">
+<span class="choice">B. </span>
+葡萄糖
+</button>
+<button class="choice" id="208_C" onclick="isTrue(this.id,True208)">
+<span class="choice">C. </span>
+乳糖
+</button>
+<button class="choice" id="208_D" onclick="isTrue(this.id,True208)">
+<span class="choice">D. </span>
+果糖
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">133. 牛奶通过发酵变成酸奶，在这个过程中，营养素含量增加的是( )</div>
+<div class="selection">
+<script>let True209='209_D'</script>
+<button class="choice" id="209_A" onclick="isTrue(this.id,True209)">
+<span class="choice">A. </span>
+钙
+</button>
+<button class="choice" id="209_B" onclick="isTrue(this.id,True209)">
+<span class="choice">B. </span>
+铁
+</button>
+<button class="choice" id="209_C" onclick="isTrue(this.id,True209)">
+<span class="choice">C. </span>
+乳糖
+</button>
+<button class="choice" id="209_D" onclick="isTrue(this.id,True209)">
+<span class="choice">D. </span>
+B族维生素
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">134. 以下有关蛋及蛋制品的说法正确的是( )</div>
+<div class="selection">
+<script>let True210='210_C'</script>
+<button class="choice" id="210_A" onclick="isTrue(this.id,True210)">
+<span class="choice">A. </span>
+鸡蛋生吃对机体十分有利
+</button>
+<button class="choice" id="210_B" onclick="isTrue(this.id,True210)">
+<span class="choice">B. </span>
+皮蛋的加工过程对B族维生素的影响较小
+</button>
+<button class="choice" id="210_C" onclick="isTrue(this.id,True210)">
+<span class="choice">C. </span>
+鸡蛋的矿物质主要存在于蛋黄中
+</button>
+<button class="choice" id="210_D" onclick="isTrue(this.id,True210)">
+<span class="choice">D. </span>
+洋鸡蛋的微量元素含量一般低于草鸡蛋
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">135. 鲜蛋加工成皮蛋后，哪类物质被严重破坏了？( )</div>
+<div class="selection">
+<script>let True211='211_C'</script>
+<button class="choice" id="211_A" onclick="isTrue(this.id,True211)">
+<span class="choice">A. </span>
+钙
+</button>
+<button class="choice" id="211_B" onclick="isTrue(this.id,True211)">
+<span class="choice">B. </span>
+蛋白质
+</button>
+<button class="choice" id="211_C" onclick="isTrue(this.id,True211)">
+<span class="choice">C. </span>
+B族维生素
+</button>
+<button class="choice" id="211_D" onclick="isTrue(this.id,True211)">
+<span class="choice">D. </span>
+脂肪
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">136. 以下蛋类加工品中可能含铅的是( )</div>
+<div class="selection">
+<script>let True212='212_A'</script>
+<button class="choice" id="212_A" onclick="isTrue(this.id,True212)">
+<span class="choice">A. </span>
+皮蛋
+</button>
+<button class="choice" id="212_B" onclick="isTrue(this.id,True212)">
+<span class="choice">B. </span>
+咸蛋
+</button>
+<button class="choice" id="212_C" onclick="isTrue(this.id,True212)">
+<span class="choice">C. </span>
+糟蛋
+</button>
+<button class="choice" id="212_D" onclick="isTrue(this.id,True212)">
+<span class="choice">D. </span>
+冰蛋
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">137. 面包烘烤过程中的美拉德反应导致面包表皮损失较多的氨基酸是( )</div>
+<div class="selection">
+<script>let True213='213_D'</script>
+<button class="choice" id="213_A" onclick="isTrue(this.id,True213)">
+<span class="choice">A. </span>
+蛋氨酸
+</button>
+<button class="choice" id="213_B" onclick="isTrue(this.id,True213)">
+<span class="choice">B. </span>
+色氨酸
+</button>
+<button class="choice" id="213_C" onclick="isTrue(this.id,True213)">
+<span class="choice">C. </span>
+亮氨酸
+</button>
+<button class="choice" id="213_D" onclick="isTrue(this.id,True213)">
+<span class="choice">D. </span>
+赖氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">138. 冷冻保藏食物时，最容易造成维生素损失的阶段是( )</div>
+<div class="selection">
+<script>let True214='214_D'</script>
+<button class="choice" id="214_A" onclick="isTrue(this.id,True214)">
+<span class="choice">A. </span>
+冷藏
+</button>
+<button class="choice" id="214_B" onclick="isTrue(this.id,True214)">
+<span class="choice">B. </span>
+预冷冻
+</button>
+<button class="choice" id="214_C" onclick="isTrue(this.id,True214)">
+<span class="choice">C. </span>
+冷冻储存
+</button>
+<button class="choice" id="214_D" onclick="isTrue(this.id,True214)">
+<span class="choice">D. </span>
+解冻
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">139. 当食物用以下方法烧烤时，水溶性维生素损失最少的是( )</div>
+<div class="selection">
+<script>let True215='215_D'</script>
+<button class="choice" id="215_A" onclick="isTrue(this.id,True215)">
+<span class="choice">A. </span>
+煤火
+</button>
+<button class="choice" id="215_B" onclick="isTrue(this.id,True215)">
+<span class="choice">B. </span>
+炭火
+</button>
+<button class="choice" id="215_C" onclick="isTrue(this.id,True215)">
+<span class="choice">C. </span>
+电炉
+</button>
+<button class="choice" id="215_D" onclick="isTrue(this.id,True215)">
+<span class="choice">D. </span>
+微波
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">140. 有关膳食营养的供应，下面哪一种说法是正确的( )。</div>
+<div class="selection">
+<script>let True216='216_A'</script>
+<button class="choice" id="216_A" onclick="isTrue(this.id,True216)">
+<span class="choice">A. </span>
+我虽然平时很少吃水果，但吃很多蔬菜，所以并不会缺乏维生素C
+</button>
+<button class="choice" id="216_B" onclick="isTrue(this.id,True216)">
+<span class="choice">B. </span>
+我尽管所吃食物品种不多，但营养摄入量符合RDA, 所以也算平衡膳食
+</button>
+<button class="choice" id="216_C" onclick="isTrue(this.id,True216)">
+<span class="choice">C. </span>
+我每天吃豆腐和牛奶，但很少吃肉，蛋白质供应肯定不够
+</button>
+<button class="choice" id="216_D" onclick="isTrue(this.id,True216)">
+<span class="choice">D. </span>
+我比较挑食，从不吃胡萝卜。所以肯定缺乏胡萝卜素
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">141. 以下有关烹调对营养素影响的叙述正确的是( )</div>
+<div class="selection">
+<script>let True217='217_D'</script>
+<button class="choice" id="217_A" onclick="isTrue(this.id,True217)">
+<span class="choice">A. </span>
+油炸比煮沸损失的水溶性维生素要少一些
+</button>
+<button class="choice" id="217_B" onclick="isTrue(this.id,True217)">
+<span class="choice">B. </span>
+蒸比煮损失的水溶性维生素要多一些
+</button>
+<button class="choice" id="217_C" onclick="isTrue(this.id,True217)">
+<span class="choice">C. </span>
+烧烤对维生素的损失与肉类原料的肥瘦度无关
+</button>
+<button class="choice" id="217_D" onclick="isTrue(this.id,True217)">
+<span class="choice">D. </span>
+挂糊对原料中的营养素有一定保护作用
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">142. 煮菜过程中最容易损失的营养素是( )</div>
+<div class="selection">
+<script>let True218='218_C'</script>
+<button class="choice" id="218_A" onclick="isTrue(this.id,True218)">
+<span class="choice">A. </span>
+蛋白质
+</button>
+<button class="choice" id="218_B" onclick="isTrue(this.id,True218)">
+<span class="choice">B. </span>
+糖类
+</button>
+<button class="choice" id="218_C" onclick="isTrue(this.id,True218)">
+<span class="choice">C. </span>
+维生素
+</button>
+<button class="choice" id="218_D" onclick="isTrue(this.id,True218)">
+<span class="choice">D. </span>
+脂肪
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">143. 以下有利于营养素保留的做法是( )</div>
+<div class="selection">
+<script>let True219='219_C'</script>
+<button class="choice" id="219_A" onclick="isTrue(this.id,True219)">
+<span class="choice">A. </span>
+蔬菜先切后洗
+</button>
+<button class="choice" id="219_B" onclick="isTrue(this.id,True219)">
+<span class="choice">B. </span>
+大米反复搓洗
+</button>
+<button class="choice" id="219_C" onclick="isTrue(this.id,True219)">
+<span class="choice">C. </span>
+蔬菜现洗现切现煮
+</button>
+<button class="choice" id="219_D" onclick="isTrue(this.id,True219)">
+<span class="choice">D. </span>
+水果削皮食用
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">144. 下列烹饪方法对维生素C破坏较少的是( )</div>
+<div class="selection">
+<script>let True220='220_C'</script>
+<button class="choice" id="220_A" onclick="isTrue(this.id,True220)">
+<span class="choice">A. </span>
+熬
+</button>
+<button class="choice" id="220_B" onclick="isTrue(this.id,True220)">
+<span class="choice">B. </span>
+长时间煮
+</button>
+<button class="choice" id="220_C" onclick="isTrue(this.id,True220)">
+<span class="choice">C. </span>
+爆炒
+</button>
+<button class="choice" id="220_D" onclick="isTrue(this.id,True220)">
+<span class="choice">D. </span>
+加碱烹调
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">145. 可明显减少维生素、矿物质等水溶性营养素损失的烹调方式是( )</div>
+<div class="selection">
+<script>let True221='221_B'</script>
+<button class="choice" id="221_A" onclick="isTrue(this.id,True221)">
+<span class="choice">A. </span>
+炸
+</button>
+<button class="choice" id="221_B" onclick="isTrue(this.id,True221)">
+<span class="choice">B. </span>
+蒸煮
+</button>
+<button class="choice" id="221_C" onclick="isTrue(this.id,True221)">
+<span class="choice">C. </span>
+烤
+</button>
+<button class="choice" id="221_D" onclick="isTrue(this.id,True221)">
+<span class="choice">D. </span>
+微波加热
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">146. 能调节人体免疫功能的食品应属于( )</div>
+<div class="selection">
+<script>let True222='222_A'</script>
+<button class="choice" id="222_A" onclick="isTrue(this.id,True222)">
+<span class="choice">A. </span>
+保健食品
+</button>
+<button class="choice" id="222_B" onclick="isTrue(this.id,True222)">
+<span class="choice">B. </span>
+强化食品
+</button>
+<button class="choice" id="222_C" onclick="isTrue(this.id,True222)">
+<span class="choice">C. </span>
+绿色食品
+</button>
+<button class="choice" id="222_D" onclick="isTrue(this.id,True222)">
+<span class="choice">D. </span>
+转基因食品
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">147. 孕妇缺乏叶酸会导致胎儿的( )。</div>
+<div class="selection">
+<script>let True223='223_B'</script>
+<button class="choice" id="223_A" onclick="isTrue(this.id,True223)">
+<span class="choice">A. </span>
+智力低下
+</button>
+<button class="choice" id="223_B" onclick="isTrue(this.id,True223)">
+<span class="choice">B. </span>
+神经管畸形
+</button>
+<button class="choice" id="223_C" onclick="isTrue(this.id,True223)">
+<span class="choice">C. </span>
+骨骼畸形
+</button>
+<button class="choice" id="223_D" onclick="isTrue(this.id,True223)">
+<span class="choice">D. </span>
+体重低
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">148. 新生儿脊柱裂、无脑儿的发生是由于孕妇在孕期缺乏( )</div>
+<div class="selection">
+<script>let True224='224_B'</script>
+<button class="choice" id="224_A" onclick="isTrue(this.id,True224)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="224_B" onclick="isTrue(this.id,True224)">
+<span class="choice">B. </span>
+叶酸
+</button>
+<button class="choice" id="224_C" onclick="isTrue(this.id,True224)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="224_D" onclick="isTrue(this.id,True224)">
+<span class="choice">D. </span>
+锌
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">149. 孕妇摄入的营养素中与新生儿先天畸形有关的是( )</div>
+<div class="selection">
+<script>let True225='225_D'</script>
+<button class="choice" id="225_A" onclick="isTrue(this.id,True225)">
+<span class="choice">A. </span>
+叶酸、维生素B6、铁
+</button>
+<button class="choice" id="225_B" onclick="isTrue(this.id,True225)">
+<span class="choice">B. </span>
+维生素A、碘、钙
+</button>
+<button class="choice" id="225_C" onclick="isTrue(this.id,True225)">
+<span class="choice">C. </span>
+维生素C、锌、碘
+</button>
+<button class="choice" id="225_D" onclick="isTrue(this.id,True225)">
+<span class="choice">D. </span>
+锌、叶酸、维生素A
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">150. 完全素食且不吃豆类者，最容易缺乏的必需氨基酸是( )</div>
+<div class="selection">
+<script>let True226='226_C'</script>
+<button class="choice" id="226_A" onclick="isTrue(this.id,True226)">
+<span class="choice">A. </span>
+亮氨酸
+</button>
+<button class="choice" id="226_B" onclick="isTrue(this.id,True226)">
+<span class="choice">B. </span>
+异亮氨酸
+</button>
+<button class="choice" id="226_C" onclick="isTrue(this.id,True226)">
+<span class="choice">C. </span>
+赖氨酸
+</button>
+<button class="choice" id="226_D" onclick="isTrue(this.id,True226)">
+<span class="choice">D. </span>
+色氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">151. 在下列食品中蛋白质消化率最高的是( )</div>
+<div class="selection">
+<script>let True227='227_B'</script>
+<button class="choice" id="227_A" onclick="isTrue(this.id,True227)">
+<span class="choice">A. </span>
+整粒大豆
+</button>
+<button class="choice" id="227_B" onclick="isTrue(this.id,True227)">
+<span class="choice">B. </span>
+豆腐
+</button>
+<button class="choice" id="227_C" onclick="isTrue(this.id,True227)">
+<span class="choice">C. </span>
+豆芽
+</button>
+<button class="choice" id="227_D" onclick="isTrue(this.id,True227)">
+<span class="choice">D. </span>
+豆浆
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">152. 膳食蛋白质中非必需氨基酸( )具有节约蛋氨酸的作用。</div>
+<div class="selection">
+<script>let True228='228_A'</script>
+<button class="choice" id="228_A" onclick="isTrue(this.id,True228)">
+<span class="choice">A. </span>
+半胱氨酸
+</button>
+<button class="choice" id="228_B" onclick="isTrue(this.id,True228)">
+<span class="choice">B. </span>
+酪氨酸
+</button>
+<button class="choice" id="228_C" onclick="isTrue(this.id,True228)">
+<span class="choice">C. </span>
+精氨酸
+</button>
+<button class="choice" id="228_D" onclick="isTrue(this.id,True228)">
+<span class="choice">D. </span>
+丝氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">153. 尿负荷试验可用于评价人体( )</div>
+<div class="selection">
+<script>let True229='229_C'</script>
+<button class="choice" id="229_A" onclick="isTrue(this.id,True229)">
+<span class="choice">A. </span>
+蛋白质缺乏
+</button>
+<button class="choice" id="229_B" onclick="isTrue(this.id,True229)">
+<span class="choice">B. </span>
+钙缺乏
+</button>
+<button class="choice" id="229_C" onclick="isTrue(this.id,True229)">
+<span class="choice">C. </span>
+水溶性维生素营养状况
+</button>
+<button class="choice" id="229_D" onclick="isTrue(this.id,True229)">
+<span class="choice">D. </span>
+脂溶性维生素营养状况
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">154. 维持人体基本生命活动的能量消耗是</div>
+<div class="selection">
+<script>let True230='230_B'</script>
+<button class="choice" id="230_A" onclick="isTrue(this.id,True230)">
+<span class="choice">A. </span>
+体力活动耗能
+</button>
+<button class="choice" id="230_B" onclick="isTrue(this.id,True230)">
+<span class="choice">B. </span>
+基础代谢
+</button>
+<button class="choice" id="230_C" onclick="isTrue(this.id,True230)">
+<span class="choice">C. </span>
+非体力活动耗能
+</button>
+<button class="choice" id="230_D" onclick="isTrue(this.id,True230)">
+<span class="choice">D. </span>
+食物热效应耗能。
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">155. 抑制膳食中非血红素铁吸收的因素有( )</div>
+<div class="selection">
+<script>let True231='231_D'</script>
+<button class="choice" id="231_A" onclick="isTrue(this.id,True231)">
+<span class="choice">A. </span>
+胃酸分泌过多
+</button>
+<button class="choice" id="231_B" onclick="isTrue(this.id,True231)">
+<span class="choice">B. </span>
+维生素C
+</button>
+<button class="choice" id="231_C" onclick="isTrue(this.id,True231)">
+<span class="choice">C. </span>
+维生素B
+</button>
+<button class="choice" id="231_D" onclick="isTrue(this.id,True231)">
+<span class="choice">D. </span>
+植酸、草酸和单宁酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">156. 能促进钙吸收的措施是</div>
+<div class="selection">
+<script>let True232='232_A'</script>
+<button class="choice" id="232_A" onclick="isTrue(this.id,True232)">
+<span class="choice">A. </span>
+经常在户外晒太阳
+</button>
+<button class="choice" id="232_B" onclick="isTrue(this.id,True232)">
+<span class="choice">B. </span>
+经常做理疗(热敷)
+</button>
+<button class="choice" id="232_C" onclick="isTrue(this.id,True232)">
+<span class="choice">C. </span>
+多吃谷类食物
+</button>
+<button class="choice" id="232_D" onclick="isTrue(this.id,True232)">
+<span class="choice">D. </span>
+多吃蔬菜、水果
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">157. 每克碳水化合物在体内可提供能量为( )</div>
+<div class="selection">
+<script>let True233='233_B'</script>
+<button class="choice" id="233_A" onclick="isTrue(this.id,True233)">
+<span class="choice">A. </span>
+4.184KJ
+</button>
+<button class="choice" id="233_B" onclick="isTrue(this.id,True233)">
+<span class="choice">B. </span>
+16.8KJ
+</button>
+<button class="choice" id="233_C" onclick="isTrue(this.id,True233)">
+<span class="choice">C. </span>
+29.3KJ
+</button>
+<button class="choice" id="233_D" onclick="isTrue(this.id,True233)">
+<span class="choice">D. </span>
+37.6KJ
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">158. 膳食蛋白质中非必需氨基酸( )具有节约苯丙氨酸的作用。</div>
+<div class="selection">
+<script>let True234='234_B'</script>
+<button class="choice" id="234_A" onclick="isTrue(this.id,True234)">
+<span class="choice">A. </span>
+半胱氨酸
+</button>
+<button class="choice" id="234_B" onclick="isTrue(this.id,True234)">
+<span class="choice">B. </span>
+酪氨酸
+</button>
+<button class="choice" id="234_C" onclick="isTrue(this.id,True234)">
+<span class="choice">C. </span>
+丙氨酸
+</button>
+<button class="choice" id="234_D" onclick="isTrue(this.id,True234)">
+<span class="choice">D. </span>
+丝氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">159. 中国营养学会推荐我国居民的碳水化物的膳食供给量应占总能量的( )</div>
+<div class="selection">
+<script>let True235='235_C'</script>
+<button class="choice" id="235_A" onclick="isTrue(this.id,True235)">
+<span class="choice">A. </span>
+45%~50%
+</button>
+<button class="choice" id="235_B" onclick="isTrue(this.id,True235)">
+<span class="choice">B. </span>
+70%以上
+</button>
+<button class="choice" id="235_C" onclick="isTrue(this.id,True235)">
+<span class="choice">C. </span>
+55%~65%
+</button>
+<button class="choice" id="235_D" onclick="isTrue(this.id,True235)">
+<span class="choice">D. </span>
+30%以下
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">160. 以下哪种氨基酸对于婴幼儿来说是必需氨基酸( )</div>
+<div class="selection">
+<script>let True236='236_B'</script>
+<button class="choice" id="236_A" onclick="isTrue(this.id,True236)">
+<span class="choice">A. </span>
+精氨酸
+</button>
+<button class="choice" id="236_B" onclick="isTrue(this.id,True236)">
+<span class="choice">B. </span>
+组氨酸
+</button>
+<button class="choice" id="236_C" onclick="isTrue(this.id,True236)">
+<span class="choice">C. </span>
+丝氨酸
+</button>
+<button class="choice" id="236_D" onclick="isTrue(this.id,True236)">
+<span class="choice">D. </span>
+胱氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">161. 浮肿型蛋白质―热能营养不良主要是由于缺乏哪种营养素( )</div>
+<div class="selection">
+<script>let True237='237_A'</script>
+<button class="choice" id="237_A" onclick="isTrue(this.id,True237)">
+<span class="choice">A. </span>
+蛋白质
+</button>
+<button class="choice" id="237_B" onclick="isTrue(this.id,True237)">
+<span class="choice">B. </span>
+热能
+</button>
+<button class="choice" id="237_C" onclick="isTrue(this.id,True237)">
+<span class="choice">C. </span>
+维生素
+</button>
+<button class="choice" id="237_D" onclick="isTrue(this.id,True237)">
+<span class="choice">D. </span>
+矿物质
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">162. 具有抗氧化作用的维生素是( )</div>
+<div class="selection">
+<script>let True238='238_C'</script>
+<button class="choice" id="238_A" onclick="isTrue(this.id,True238)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="238_B" onclick="isTrue(this.id,True238)">
+<span class="choice">B. </span>
+维生素D
+</button>
+<button class="choice" id="238_C" onclick="isTrue(this.id,True238)">
+<span class="choice">C. </span>
+维生素E
+</button>
+<button class="choice" id="238_D" onclick="isTrue(this.id,True238)">
+<span class="choice">D. </span>
+叶酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">163. 食物中长期缺乏维生素B1易引起( )</div>
+<div class="selection">
+<script>let True239='239_C'</script>
+<button class="choice" id="239_A" onclick="isTrue(this.id,True239)">
+<span class="choice">A. </span>
+蛋白质热能营养不良
+</button>
+<button class="choice" id="239_B" onclick="isTrue(this.id,True239)">
+<span class="choice">B. </span>
+癞皮病
+</button>
+<button class="choice" id="239_C" onclick="isTrue(this.id,True239)">
+<span class="choice">C. </span>
+脚气病
+</button>
+<button class="choice" id="239_D" onclick="isTrue(this.id,True239)">
+<span class="choice">D. </span>
+败血病
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">164. 人体所需的一部分尼克酸可由体内哪种氨基酸转化( )</div>
+<div class="selection">
+<script>let True240='240_C'</script>
+<button class="choice" id="240_A" onclick="isTrue(this.id,True240)">
+<span class="choice">A. </span>
+苏氨酸
+</button>
+<button class="choice" id="240_B" onclick="isTrue(this.id,True240)">
+<span class="choice">B. </span>
+赖氨酸
+</button>
+<button class="choice" id="240_C" onclick="isTrue(this.id,True240)">
+<span class="choice">C. </span>
+色氨酸
+</button>
+<button class="choice" id="240_D" onclick="isTrue(this.id,True240)">
+<span class="choice">D. </span>
+蛋氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">165. 维生素B2的良好来源是( )</div>
+<div class="selection">
+<script>let True241='241_D'</script>
+<button class="choice" id="241_A" onclick="isTrue(this.id,True241)">
+<span class="choice">A. </span>
+白菜
+</button>
+<button class="choice" id="241_B" onclick="isTrue(this.id,True241)">
+<span class="choice">B. </span>
+菠菜
+</button>
+<button class="choice" id="241_C" onclick="isTrue(this.id,True241)">
+<span class="choice">C. </span>
+大米
+</button>
+<button class="choice" id="241_D" onclick="isTrue(this.id,True241)">
+<span class="choice">D. </span>
+动物肝脏
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">166. 维生素A的主要来源是( )</div>
+<div class="selection">
+<script>let True242='242_D'</script>
+<button class="choice" id="242_A" onclick="isTrue(this.id,True242)">
+<span class="choice">A. </span>
+马铃薯
+</button>
+<button class="choice" id="242_B" onclick="isTrue(this.id,True242)">
+<span class="choice">B. </span>
+梨子
+</button>
+<button class="choice" id="242_C" onclick="isTrue(this.id,True242)">
+<span class="choice">C. </span>
+小麦
+</button>
+<button class="choice" id="242_D" onclick="isTrue(this.id,True242)">
+<span class="choice">D. </span>
+动物肝脏
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">167. 尿负荷试验可用来评价下列哪些营养素的体内营养状况( )</div>
+<div class="selection">
+<script>let True243='243_D'</script>
+<button class="choice" id="243_A" onclick="isTrue(this.id,True243)">
+<span class="choice">A. </span>
+维生素E
+</button>
+<button class="choice" id="243_B" onclick="isTrue(this.id,True243)">
+<span class="choice">B. </span>
+赖氨酸
+</button>
+<button class="choice" id="243_C" onclick="isTrue(this.id,True243)">
+<span class="choice">C. </span>
+维生素A
+</button>
+<button class="choice" id="243_D" onclick="isTrue(this.id,True243)">
+<span class="choice">D. </span>
+尼克酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">168. 下列哪组全部是人体必需氨基酸( )</div>
+<div class="selection">
+<script>let True244='244_B'</script>
+<button class="choice" id="244_A" onclick="isTrue(this.id,True244)">
+<span class="choice">A. </span>
+天门冬氨酸、苯丙氨酸
+</button>
+<button class="choice" id="244_B" onclick="isTrue(this.id,True244)">
+<span class="choice">B. </span>
+亮氨酸、赖氨酸
+</button>
+<button class="choice" id="244_C" onclick="isTrue(this.id,True244)">
+<span class="choice">C. </span>
+缬氨酸、精氨酸
+</button>
+<button class="choice" id="244_D" onclick="isTrue(this.id,True244)">
+<span class="choice">D. </span>
+苏氨酸、脯氨酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">169. 与能量代谢无关的维生素是( )</div>
+<div class="selection">
+<script>let True245='245_B'</script>
+<button class="choice" id="245_A" onclick="isTrue(this.id,True245)">
+<span class="choice">A. </span>
+硫胺素
+</button>
+<button class="choice" id="245_B" onclick="isTrue(this.id,True245)">
+<span class="choice">B. </span>
+维生素A
+</button>
+<button class="choice" id="245_C" onclick="isTrue(this.id,True245)">
+<span class="choice">C. </span>
+尼克酸
+</button>
+<button class="choice" id="245_D" onclick="isTrue(this.id,True245)">
+<span class="choice">D. </span>
+核黄素
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">170. 下列食品中哪类食品含碳水化合物最多？( )</div>
+<div class="selection">
+<script>let True246='246_B'</script>
+<button class="choice" id="246_A" onclick="isTrue(this.id,True246)">
+<span class="choice">A. </span>
+鸡蛋
+</button>
+<button class="choice" id="246_B" onclick="isTrue(this.id,True246)">
+<span class="choice">B. </span>
+粮食
+</button>
+<button class="choice" id="246_C" onclick="isTrue(this.id,True246)">
+<span class="choice">C. </span>
+鱼类
+</button>
+<button class="choice" id="246_D" onclick="isTrue(this.id,True246)">
+<span class="choice">D. </span>
+蔬菜
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">171. 粮食加工精度越高( )</div>
+<div class="selection">
+<script>let True247='247_D'</script>
+<button class="choice" id="247_A" onclick="isTrue(this.id,True247)">
+<span class="choice">A. </span>
+纤维素含量越高，硫胺素含量越高
+</button>
+<button class="choice" id="247_B" onclick="isTrue(this.id,True247)">
+<span class="choice">B. </span>
+纤维素含量越高，硫胺素含量越低
+</button>
+<button class="choice" id="247_C" onclick="isTrue(this.id,True247)">
+<span class="choice">C. </span>
+纤维素含量越低，硫胺素含量越高
+</button>
+<button class="choice" id="247_D" onclick="isTrue(this.id,True247)">
+<span class="choice">D. </span>
+纤维素含量越低，硫胺素含量越低
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">172. 含维生素C最多的蔬菜是( )</div>
+<div class="selection">
+<script>let True248='248_D'</script>
+<button class="choice" id="248_A" onclick="isTrue(this.id,True248)">
+<span class="choice">A. </span>
+菠菜
+</button>
+<button class="choice" id="248_B" onclick="isTrue(this.id,True248)">
+<span class="choice">B. </span>
+南瓜
+</button>
+<button class="choice" id="248_C" onclick="isTrue(this.id,True248)">
+<span class="choice">C. </span>
+白菜
+</button>
+<button class="choice" id="248_D" onclick="isTrue(this.id,True248)">
+<span class="choice">D. </span>
+柿子椒
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">173. 影响蔬菜中钙吸收的主要因素是( )</div>
+<div class="selection">
+<script>let True249='249_B'</script>
+<button class="choice" id="249_A" onclick="isTrue(this.id,True249)">
+<span class="choice">A. </span>
+磷酸
+</button>
+<button class="choice" id="249_B" onclick="isTrue(this.id,True249)">
+<span class="choice">B. </span>
+草酸
+</button>
+<button class="choice" id="249_C" onclick="isTrue(this.id,True249)">
+<span class="choice">C. </span>
+琥珀酸
+</button>
+<button class="choice" id="249_D" onclick="isTrue(this.id,True249)">
+<span class="choice">D. </span>
+植酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">174. 有关牛奶，不正确的是( )</div>
+<div class="selection">
+<script>let True250='250_C'</script>
+<button class="choice" id="250_A" onclick="isTrue(this.id,True250)">
+<span class="choice">A. </span>
+牛奶蛋白质为优质蛋白质
+</button>
+<button class="choice" id="250_B" onclick="isTrue(this.id,True250)">
+<span class="choice">B. </span>
+牛奶为钙的良好来源
+</button>
+<button class="choice" id="250_C" onclick="isTrue(this.id,True250)">
+<span class="choice">C. </span>
+牛奶含有丰富的铁
+</button>
+<button class="choice" id="250_D" onclick="isTrue(this.id,True250)">
+<span class="choice">D. </span>
+牛奶中含有人体需要的多种维生素
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">175. 大豆油中，高达50%以上的不饱和脂肪酸是( )</div>
+<div class="selection">
+<script>let True251='251_A'</script>
+<button class="choice" id="251_A" onclick="isTrue(this.id,True251)">
+<span class="choice">A. </span>
+亚油酸
+</button>
+<button class="choice" id="251_B" onclick="isTrue(this.id,True251)">
+<span class="choice">B. </span>
+花生四烯酸
+</button>
+<button class="choice" id="251_C" onclick="isTrue(this.id,True251)">
+<span class="choice">C. </span>
+α-亚麻酸
+</button>
+<button class="choice" id="251_D" onclick="isTrue(this.id,True251)">
+<span class="choice">D. </span>
+DHA
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">176. 豆类加工后可提高蛋白质消化率，下列何种食物的蛋白质消化率最高( )</div>
+<div class="selection">
+<script>let True252='252_A'</script>
+<button class="choice" id="252_A" onclick="isTrue(this.id,True252)">
+<span class="choice">A. </span>
+豆腐
+</button>
+<button class="choice" id="252_B" onclick="isTrue(this.id,True252)">
+<span class="choice">B. </span>
+豆浆
+</button>
+<button class="choice" id="252_C" onclick="isTrue(this.id,True252)">
+<span class="choice">C. </span>
+豆芽
+</button>
+<button class="choice" id="252_D" onclick="isTrue(this.id,True252)">
+<span class="choice">D. </span>
+整粒熟大豆
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">177. 大豆中的蛋白质含量( )</div>
+<div class="selection">
+<script>let True253='253_B'</script>
+<button class="choice" id="253_A" onclick="isTrue(this.id,True253)">
+<span class="choice">A. </span>
+15~20%
+</button>
+<button class="choice" id="253_B" onclick="isTrue(this.id,True253)">
+<span class="choice">B. </span>
+35~40%
+</button>
+<button class="choice" id="253_C" onclick="isTrue(this.id,True253)">
+<span class="choice">C. </span>
+50~60%
+</button>
+<button class="choice" id="253_D" onclick="isTrue(this.id,True253)">
+<span class="choice">D. </span>
+3~40%
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">178. 以下大豆制品中，哪一种是VC的良好来源( )</div>
+<div class="selection">
+<script>let True254='254_C'</script>
+<button class="choice" id="254_A" onclick="isTrue(this.id,True254)">
+<span class="choice">A. </span>
+豆腐
+</button>
+<button class="choice" id="254_B" onclick="isTrue(this.id,True254)">
+<span class="choice">B. </span>
+豆豉
+</button>
+<button class="choice" id="254_C" onclick="isTrue(this.id,True254)">
+<span class="choice">C. </span>
+豆芽
+</button>
+<button class="choice" id="254_D" onclick="isTrue(this.id,True254)">
+<span class="choice">D. </span>
+豆浆
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">179. 以下水果中VC含量最高的是( )</div>
+<div class="selection">
+<script>let True255='255_D'</script>
+<button class="choice" id="255_A" onclick="isTrue(this.id,True255)">
+<span class="choice">A. </span>
+柠檬
+</button>
+<button class="choice" id="255_B" onclick="isTrue(this.id,True255)">
+<span class="choice">B. </span>
+山楂
+</button>
+<button class="choice" id="255_C" onclick="isTrue(this.id,True255)">
+<span class="choice">C. </span>
+桔子
+</button>
+<button class="choice" id="255_D" onclick="isTrue(this.id,True255)">
+<span class="choice">D. </span>
+猕猴桃
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">180. 在米的淘洗过程中，主要损失的营养是( )</div>
+<div class="selection">
+<script>let True256='256_A'</script>
+<button class="choice" id="256_A" onclick="isTrue(this.id,True256)">
+<span class="choice">A. </span>
+B族维生素和无机盐
+</button>
+<button class="choice" id="256_B" onclick="isTrue(this.id,True256)">
+<span class="choice">B. </span>
+碳水化合物
+</button>
+<button class="choice" id="256_C" onclick="isTrue(this.id,True256)">
+<span class="choice">C. </span>
+蛋白质
+</button>
+<button class="choice" id="256_D" onclick="isTrue(this.id,True256)">
+<span class="choice">D. </span>
+维生素C
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">181. 牛奶中含量最低的矿物质是以下哪一种( )</div>
+<div class="selection">
+<script>let True257='257_B'</script>
+<button class="choice" id="257_A" onclick="isTrue(this.id,True257)">
+<span class="choice">A. </span>
+钙
+</button>
+<button class="choice" id="257_B" onclick="isTrue(this.id,True257)">
+<span class="choice">B. </span>
+铁
+</button>
+<button class="choice" id="257_C" onclick="isTrue(this.id,True257)">
+<span class="choice">C. </span>
+钾
+</button>
+<button class="choice" id="257_D" onclick="isTrue(this.id,True257)">
+<span class="choice">D. </span>
+钠
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">182. 孕妇缺乏叶酸会导致胎儿的( )。</div>
+<div class="selection">
+<script>let True258='258_B'</script>
+<button class="choice" id="258_A" onclick="isTrue(this.id,True258)">
+<span class="choice">A. </span>
+智力低下
+</button>
+<button class="choice" id="258_B" onclick="isTrue(this.id,True258)">
+<span class="choice">B. </span>
+神经管畸形
+</button>
+<button class="choice" id="258_C" onclick="isTrue(this.id,True258)">
+<span class="choice">C. </span>
+骨骼畸形
+</button>
+<button class="choice" id="258_D" onclick="isTrue(this.id,True258)">
+<span class="choice">D. </span>
+体重低
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">183. 新生儿脊柱裂、无脑儿的发生是由于孕妇在孕期缺乏( )</div>
+<div class="selection">
+<script>let True259='259_B'</script>
+<button class="choice" id="259_A" onclick="isTrue(this.id,True259)">
+<span class="choice">A. </span>
+维生素A
+</button>
+<button class="choice" id="259_B" onclick="isTrue(this.id,True259)">
+<span class="choice">B. </span>
+叶酸
+</button>
+<button class="choice" id="259_C" onclick="isTrue(this.id,True259)">
+<span class="choice">C. </span>
+维生素C
+</button>
+<button class="choice" id="259_D" onclick="isTrue(this.id,True259)">
+<span class="choice">D. </span>
+锌
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">184. 孕妇摄入的营养素中与新生儿先天畸形有关的是( )</div>
+<div class="selection">
+<script>let True260='260_D'</script>
+<button class="choice" id="260_A" onclick="isTrue(this.id,True260)">
+<span class="choice">A. </span>
+叶酸、维生素B6、铁
+</button>
+<button class="choice" id="260_B" onclick="isTrue(this.id,True260)">
+<span class="choice">B. </span>
+维生素A、碘、钙
+</button>
+<button class="choice" id="260_C" onclick="isTrue(this.id,True260)">
+<span class="choice">C. </span>
+维生素C、锌、碘
+</button>
+<button class="choice" id="260_D" onclick="isTrue(this.id,True260)">
+<span class="choice">D. </span>
+锌、叶酸、维生素A
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">185. 下列牛乳和母乳比较中正确的陈述是( )</div>
+<div class="selection">
+<script>let True261='261_A'</script>
+<button class="choice" id="261_A" onclick="isTrue(this.id,True261)">
+<span class="choice">A. </span>
+牛乳的乳糖含量低于母乳
+</button>
+<button class="choice" id="261_B" onclick="isTrue(this.id,True261)">
+<span class="choice">B. </span>
+牛乳的钙含量低于母乳
+</button>
+<button class="choice" id="261_C" onclick="isTrue(this.id,True261)">
+<span class="choice">C. </span>
+牛乳的酪蛋白含量低于母乳
+</button>
+<button class="choice" id="261_D" onclick="isTrue(this.id,True261)">
+<span class="choice">D. </span>
+牛乳的脂肪含量低于母乳
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">186. 母乳中有很多促进钙吸收的因素，其中不包括( )。</div>
+<div class="selection">
+<script>let True262='262_A'</script>
+<button class="choice" id="262_A" onclick="isTrue(this.id,True262)">
+<span class="choice">A. </span>
+饱和脂肪酸
+</button>
+<button class="choice" id="262_B" onclick="isTrue(this.id,True262)">
+<span class="choice">B. </span>
+乳糖
+</button>
+<button class="choice" id="262_C" onclick="isTrue(this.id,True262)">
+<span class="choice">C. </span>
+蛋白质
+</button>
+<button class="choice" id="262_D" onclick="isTrue(this.id,True262)">
+<span class="choice">D. </span>
+氨基酸
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">187. 为适合婴儿消化系统的特点，避免食品过敏，婴儿首先添加的辅食种类应为( )</div>
+<div class="selection">
+<script>let True263='263_B'</script>
+<button class="choice" id="263_A" onclick="isTrue(this.id,True263)">
+<span class="choice">A. </span>
+蛋类
+</button>
+<button class="choice" id="263_B" onclick="isTrue(this.id,True263)">
+<span class="choice">B. </span>
+谷类
+</button>
+<button class="choice" id="263_C" onclick="isTrue(this.id,True263)">
+<span class="choice">C. </span>
+豆类
+</button>
+<button class="choice" id="263_D" onclick="isTrue(this.id,True263)">
+<span class="choice">D. </span>
+肉类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">188. 为了满足生长发育的需要，10~13岁儿童( )</div>
+<div class="selection">
+<script>let True264='264_D'</script>
+<button class="choice" id="264_A" onclick="isTrue(this.id,True264)">
+<span class="choice">A. </span>
+铜的摄入量应高于成年人
+</button>
+<button class="choice" id="264_B" onclick="isTrue(this.id,True264)">
+<span class="choice">B. </span>
+碘的摄入量应高于成年人
+</button>
+<button class="choice" id="264_C" onclick="isTrue(this.id,True264)">
+<span class="choice">C. </span>
+铁的摄入量应高于成年人
+</button>
+<button class="choice" id="264_D" onclick="isTrue(this.id,True264)">
+<span class="choice">D. </span>
+钙的摄入量应高于成年人
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">189. 给婴儿添加辅食的顺序是:</div>
+<div class="selection">
+<script>let True265='265_D'</script>
+<button class="choice" id="265_A" onclick="isTrue(this.id,True265)">
+<span class="choice">A. </span>
+谷类→水果→蔬菜→鱼肉蛋类
+</button>
+<button class="choice" id="265_B" onclick="isTrue(this.id,True265)">
+<span class="choice">B. </span>
+谷类→鱼肉蛋类→水果→蔬菜
+</button>
+<button class="choice" id="265_C" onclick="isTrue(this.id,True265)">
+<span class="choice">C. </span>
+蔬菜→谷类→水果→鱼肉蛋类
+</button>
+<button class="choice" id="265_D" onclick="isTrue(this.id,True265)">
+<span class="choice">D. </span>
+谷类→蔬菜→水果→鱼肉蛋类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">190. 儿童生长发育迟缓、食欲减退或有异食癖，最可能缺乏( )。</div>
+<div class="selection">
+<script>let True266='266_D'</script>
+<button class="choice" id="266_A" onclick="isTrue(this.id,True266)">
+<span class="choice">A. </span>
+蛋白质和热能
+</button>
+<button class="choice" id="266_B" onclick="isTrue(this.id,True266)">
+<span class="choice">B. </span>
+钙
+</button>
+<button class="choice" id="266_C" onclick="isTrue(this.id,True266)">
+<span class="choice">C. </span>
+维生素D
+</button>
+<button class="choice" id="266_D" onclick="isTrue(this.id,True266)">
+<span class="choice">D. </span>
+锌
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">191. 老年人保证充足的维生素E供给量是为了</div>
+<div class="selection">
+<script>let True267='267_C'</script>
+<button class="choice" id="267_A" onclick="isTrue(this.id,True267)">
+<span class="choice">A. </span>
+抗疲劳
+</button>
+<button class="choice" id="267_B" onclick="isTrue(this.id,True267)">
+<span class="choice">B. </span>
+增进食欲
+</button>
+<button class="choice" id="267_C" onclick="isTrue(this.id,True267)">
+<span class="choice">C. </span>
+增强机体的抗氧化功能
+</button>
+<button class="choice" id="267_D" onclick="isTrue(this.id,True267)">
+<span class="choice">D. </span>
+降低胆固醇
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">192. 与老年人容易发生的腰背酸痛有较密切关系的营养素是( )</div>
+<div class="selection">
+<script>let True268='268_B'</script>
+<button class="choice" id="268_A" onclick="isTrue(this.id,True268)">
+<span class="choice">A. </span>
+钠
+</button>
+<button class="choice" id="268_B" onclick="isTrue(this.id,True268)">
+<span class="choice">B. </span>
+钙
+</button>
+<button class="choice" id="268_C" onclick="isTrue(this.id,True268)">
+<span class="choice">C. </span>
+铜
+</button>
+<button class="choice" id="268_D" onclick="isTrue(this.id,True268)">
+<span class="choice">D. </span>
+维生素A
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">193. 超氧化物歧化酶(SOD)的主要组成成分是( )</div>
+<div class="selection">
+<script>let True269='269_C'</script>
+<button class="choice" id="269_A" onclick="isTrue(this.id,True269)">
+<span class="choice">A. </span>
+铜
+</button>
+<button class="choice" id="269_B" onclick="isTrue(this.id,True269)">
+<span class="choice">B. </span>
+铁
+</button>
+<button class="choice" id="269_C" onclick="isTrue(this.id,True269)">
+<span class="choice">C. </span>
+锌
+</button>
+<button class="choice" id="269_D" onclick="isTrue(this.id,True269)">
+<span class="choice">D. </span>
+硒
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">194. 血液中下列哪种元素含量降低的孕妇比较容易被致病菌感染( )。</div>
+<div class="selection">
+<script>let True270='270_C'</script>
+<button class="choice" id="270_A" onclick="isTrue(this.id,True270)">
+<span class="choice">A. </span>
+铁
+</button>
+<button class="choice" id="270_B" onclick="isTrue(this.id,True270)">
+<span class="choice">B. </span>
+钙
+</button>
+<button class="choice" id="270_C" onclick="isTrue(this.id,True270)">
+<span class="choice">C. </span>
+锌
+</button>
+<button class="choice" id="270_D" onclick="isTrue(this.id,True270)">
+<span class="choice">D. </span>
+硒
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">195. ( )是指人群消费的食物种类及数量的相对组成。</div>
+<div class="selection">
+<script>let True271='271_A'</script>
+<button class="choice" id="271_A" onclick="isTrue(this.id,True271)">
+<span class="choice">A. </span>
+膳食结构
+</button>
+<button class="choice" id="271_B" onclick="isTrue(this.id,True271)">
+<span class="choice">B. </span>
+营养结构
+</button>
+<button class="choice" id="271_C" onclick="isTrue(this.id,True271)">
+<span class="choice">C. </span>
+健康指数
+</button>
+<button class="choice" id="271_D" onclick="isTrue(this.id,True271)">
+<span class="choice">D. </span>
+体质指数
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">196. 我国第一个《中国居民膳食指南》制订的时间是( )</div>
+<div class="selection">
+<script>let True272='272_C'</script>
+<button class="choice" id="272_A" onclick="isTrue(this.id,True272)">
+<span class="choice">A. </span>
+1949年
+</button>
+<button class="choice" id="272_B" onclick="isTrue(this.id,True272)">
+<span class="choice">B. </span>
+1962年
+</button>
+<button class="choice" id="272_C" onclick="isTrue(this.id,True272)">
+<span class="choice">C. </span>
+1989年
+</button>
+<button class="choice" id="272_D" onclick="isTrue(this.id,True272)">
+<span class="choice">D. </span>
+1997年
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">197. 1997年修订的中国居民膳食指南的内容共有( )</div>
+<div class="selection">
+<script>let True273='273_C'</script>
+<button class="choice" id="273_A" onclick="isTrue(this.id,True273)">
+<span class="choice">A. </span>
+6方面
+</button>
+<button class="choice" id="273_B" onclick="isTrue(this.id,True273)">
+<span class="choice">B. </span>
+7方面
+</button>
+<button class="choice" id="273_C" onclick="isTrue(this.id,True273)">
+<span class="choice">C. </span>
+8方面
+</button>
+<button class="choice" id="273_D" onclick="isTrue(this.id,True273)">
+<span class="choice">D. </span>
+9方面
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">198. 《中国居民膳食指南》建议“常吃奶类、豆类及其制品”, 因为这是人体钙的良好来源。对老人来说，补钙主要可以( )</div>
+<div class="selection">
+<script>let True274='274_D'</script>
+<button class="choice" id="274_A" onclick="isTrue(this.id,True274)">
+<span class="choice">A. </span>
+预防佝偻病
+</button>
+<button class="choice" id="274_B" onclick="isTrue(this.id,True274)">
+<span class="choice">B. </span>
+提高骨密度
+</button>
+<button class="choice" id="274_C" onclick="isTrue(this.id,True274)">
+<span class="choice">C. </span>
+提高骨矿含量
+</button>
+<button class="choice" id="274_D" onclick="isTrue(this.id,True274)">
+<span class="choice">D. </span>
+减缓骨矿物质丢失的速度
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">199. 中国居民“平衡膳食宝塔”按食物种类进行分层，其层数为( )</div>
+<div class="selection">
+<script>let True275='275_C'</script>
+<button class="choice" id="275_A" onclick="isTrue(this.id,True275)">
+<span class="choice">A. </span>
+3层
+</button>
+<button class="choice" id="275_B" onclick="isTrue(this.id,True275)">
+<span class="choice">B. </span>
+4层
+</button>
+<button class="choice" id="275_C" onclick="isTrue(this.id,True275)">
+<span class="choice">C. </span>
+5层
+</button>
+<button class="choice" id="275_D" onclick="isTrue(this.id,True275)">
+<span class="choice">D. </span>
+6层
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">200. 在中国居民“平衡膳食宝塔”中，人们膳食中能量的主要来源是( )</div>
+<div class="selection">
+<script>let True276='276_A'</script>
+<button class="choice" id="276_A" onclick="isTrue(this.id,True276)">
+<span class="choice">A. </span>
+谷类
+</button>
+<button class="choice" id="276_B" onclick="isTrue(this.id,True276)">
+<span class="choice">B. </span>
+蔬菜、水果类
+</button>
+<button class="choice" id="276_C" onclick="isTrue(this.id,True276)">
+<span class="choice">C. </span>
+鱼、肉、蛋类
+</button>
+<button class="choice" id="276_D" onclick="isTrue(this.id,True276)">
+<span class="choice">D. </span>
+奶、豆类
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">201. “平衡膳食宝塔”建议的每人每日各类食物适宜摄入量范围适用的对象是( )</div>
+<div class="selection">
+<script>let True277='277_C'</script>
+<button class="choice" id="277_A" onclick="isTrue(this.id,True277)">
+<span class="choice">A. </span>
+儿童
+</button>
+<button class="choice" id="277_B" onclick="isTrue(this.id,True277)">
+<span class="choice">B. </span>
+青少年
+</button>
+<button class="choice" id="277_C" onclick="isTrue(this.id,True277)">
+<span class="choice">C. </span>
+一般健康成人
+</button>
+<button class="choice" id="277_D" onclick="isTrue(this.id,True277)">
+<span class="choice">D. </span>
+老人
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">202. “平衡膳食宝塔”建议的各类食物的摄入量是指( )</div>
+<div class="selection">
+<script>let True278='278_A'</script>
+<button class="choice" id="278_A" onclick="isTrue(this.id,True278)">
+<span class="choice">A. </span>
+食物的生重
+</button>
+<button class="choice" id="278_B" onclick="isTrue(this.id,True278)">
+<span class="choice">B. </span>
+某种具体食物的重量
+</button>
+<button class="choice" id="278_C" onclick="isTrue(this.id,True278)">
+<span class="choice">C. </span>
+食物的熟重
+</button>
+<button class="choice" id="278_D" onclick="isTrue(this.id,True278)">
+<span class="choice">D. </span>
+每日必须摄入的食物数量
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">203. 根据“平衡膳食宝塔”同类互换原则，以下可用于替换馒头的食物是( )</div>
+<div class="selection">
+<script>let True279='279_D'</script>
+<button class="choice" id="279_A" onclick="isTrue(this.id,True279)">
+<span class="choice">A. </span>
+黄豆
+</button>
+<button class="choice" id="279_B" onclick="isTrue(this.id,True279)">
+<span class="choice">B. </span>
+瘦猪肉
+</button>
+<button class="choice" id="279_C" onclick="isTrue(this.id,True279)">
+<span class="choice">C. </span>
+菠菜
+</button>
+<button class="choice" id="279_D" onclick="isTrue(this.id,True279)">
+<span class="choice">D. </span>
+面包
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">204. 条件所限无法采用同类互换原则满足平衡膳食要求时，能作为乳及肉类的替代食物是( )</div>
+<div class="selection">
+<script>let True280='280_D'</script>
+<button class="choice" id="280_A" onclick="isTrue(this.id,True280)">
+<span class="choice">A. </span>
+谷类食物
+</button>
+<button class="choice" id="280_B" onclick="isTrue(this.id,True280)">
+<span class="choice">B. </span>
+蔬菜
+</button>
+<button class="choice" id="280_C" onclick="isTrue(this.id,True280)">
+<span class="choice">C. </span>
+水果
+</button>
+<button class="choice" id="280_D" onclick="isTrue(this.id,True280)">
+<span class="choice">D. </span>
+豆类食物
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">205. 我国管理食品营养强化剂使用的国家标准是( )</div>
+<div class="selection">
+<script>let True281='281_B'</script>
+<button class="choice" id="281_A" onclick="isTrue(this.id,True281)">
+<span class="choice">A. </span>
+GB 2760
+</button>
+<button class="choice" id="281_B" onclick="isTrue(this.id,True281)">
+<span class="choice">B. </span>
+GB 14880
+</button>
+<button class="choice" id="281_C" onclick="isTrue(this.id,True281)">
+<span class="choice">C. </span>
+GB 7718
+</button>
+<button class="choice" id="281_D" onclick="isTrue(this.id,True281)">
+<span class="choice">D. </span>
+GB 28050
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">206. 预包装食品标签的强制标示内容不包括( )</div>
+<div class="selection">
+<script>let True282='282_C'</script>
+<button class="choice" id="282_A" onclick="isTrue(this.id,True282)">
+<span class="choice">A. </span>
+产品名称
+</button>
+<button class="choice" id="282_B" onclick="isTrue(this.id,True282)">
+<span class="choice">B. </span>
+生产日期
+</button>
+<button class="choice" id="282_C" onclick="isTrue(this.id,True282)">
+<span class="choice">C. </span>
+食品风味宣传语
+</button>
+<button class="choice" id="282_D" onclick="isTrue(this.id,True282)">
+<span class="choice">D. </span>
+生产者名称与地址
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">207. 营养成分表中，能量的法定标示单位是( )</div>
+<div class="selection">
+<script>let True283='283_B'</script>
+<button class="choice" id="283_A" onclick="isTrue(this.id,True283)">
+<span class="choice">A. </span>
+kcal
+</button>
+<button class="choice" id="283_B" onclick="isTrue(this.id,True283)">
+<span class="choice">B. </span>
+kJ
+</button>
+<button class="choice" id="283_C" onclick="isTrue(this.id,True283)">
+<span class="choice">C. </span>
+g
+</button>
+<button class="choice" id="283_D" onclick="isTrue(this.id,True283)">
+<span class="choice">D. </span>
+mg
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">208. 下列食品中属于特殊膳食用食品的是( )</div>
+<div class="selection">
+<script>let True284='284_B'</script>
+<button class="choice" id="284_A" onclick="isTrue(this.id,True284)">
+<span class="choice">A. </span>
+普通饼干
+</button>
+<button class="choice" id="284_B" onclick="isTrue(this.id,True284)">
+<span class="choice">B. </span>
+婴幼儿配方谷粉
+</button>
+<button class="choice" id="284_C" onclick="isTrue(this.id,True284)">
+<span class="choice">C. </span>
+碳酸饮料
+</button>
+<button class="choice" id="284_D" onclick="isTrue(this.id,True284)">
+<span class="choice">D. </span>
+酱腌菜
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">209. 关于食品营养强化，下列说法正确的是( )</div>
+<div class="selection">
+<script>let True285='285_C'</script>
+<button class="choice" id="285_A" onclick="isTrue(this.id,True285)">
+<span class="choice">A. </span>
+强化剂可以按生产需要无限量添加
+</button>
+<button class="choice" id="285_B" onclick="isTrue(this.id,True285)">
+<span class="choice">B. </span>
+只能强化维生素，不能强化矿物质
+</button>
+<button class="choice" id="285_C" onclick="isTrue(this.id,True285)">
+<span class="choice">C. </span>
+强化的目的是弥补膳食中营养素的不足
+</button>
+<button class="choice" id="285_D" onclick="isTrue(this.id,True285)">
+<span class="choice">D. </span>
+任何食品都可以随意进行营养强化
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">210. GB 28050规定，营养成分表强制标示的核心项目即“1+4”是( )</div>
+<div class="selection">
+<script>let True286='286_A'</script>
+<button class="choice" id="286_A" onclick="isTrue(this.id,True286)">
+<span class="choice">A. </span>
+能量、蛋白质、脂肪、碳水化合物、钠
+</button>
+<button class="choice" id="286_B" onclick="isTrue(this.id,True286)">
+<span class="choice">B. </span>
+能量、蛋白质、脂肪、维生素A、钙
+</button>
+<button class="choice" id="286_C" onclick="isTrue(this.id,True286)">
+<span class="choice">C. </span>
+蛋白质、脂肪、碳水化合物、铁、锌
+</button>
+<button class="choice" id="286_D" onclick="isTrue(this.id,True286)">
+<span class="choice">D. </span>
+能量、糖、饱和脂肪、反式脂肪、钠
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">211. 关于预包装食品保质期的标示，正确的做法是( )</div>
+<div class="selection">
+<script>let True287='287_B'</script>
+<button class="choice" id="287_A" onclick="isTrue(this.id,True287)">
+<span class="choice">A. </span>
+只在合格证上注明，外包装可以不标
+</button>
+<button class="choice" id="287_B" onclick="isTrue(this.id,True287)">
+<span class="choice">B. </span>
+清晰、醒目地标示，便于消费者辨识
+</button>
+<button class="choice" id="287_C" onclick="isTrue(this.id,True287)">
+<span class="choice">C. </span>
+可用“尽快食用”一类模糊表述代替日期
+</button>
+<button class="choice" id="287_D" onclick="isTrue(this.id,True287)">
+<span class="choice">D. </span>
+进口食品可以不标示保质期
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">212. 下列声称中属于含量声称的是( )</div>
+<div class="selection">
+<script>let True288='288_A'</script>
+<button class="choice" id="288_A" onclick="isTrue(this.id,True288)">
+<span class="choice">A. </span>
+高钙牛奶
+</button>
+<button class="choice" id="288_B" onclick="isTrue(this.id,True288)">
+<span class="choice">B. </span>
+钙有助于骨骼和牙齿健康
+</button>
+<button class="choice" id="288_C" onclick="isTrue(this.id,True288)">
+<span class="choice">C. </span>
+低脂膳食有助于控制体重
+</button>
+<button class="choice" id="288_D" onclick="isTrue(this.id,True288)">
+<span class="choice">D. </span>
+膳食纤维有助于维持正常肠道功能
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">213. 选择营养强化载体食品时，最不合适的是( )</div>
+<div class="selection">
+<script>let True289='289_D'</script>
+<button class="choice" id="289_A" onclick="isTrue(this.id,True289)">
+<span class="choice">A. </span>
+目标人群经常消费的食品
+</button>
+<button class="choice" id="289_B" onclick="isTrue(this.id,True289)">
+<span class="choice">B. </span>
+加工贮藏中强化剂较稳定的食品
+</button>
+<button class="choice" id="289_C" onclick="isTrue(this.id,True289)">
+<span class="choice">C. </span>
+日常食用量大、便于控制摄入的食品
+</button>
+<button class="choice" id="289_D" onclick="isTrue(this.id,True289)">
+<span class="choice">D. </span>
+受众面窄、偶尔食用的高档零食
+</button>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">214. 关于进口预包装食品的标签，下列说法正确的是( )</div>
+<div class="selection">
+<script>let True290='290_B'</script>
+<button class="choice" id="290_A" onclick="isTrue(this.id,True290)">
+<span class="choice">A. </span>
+只有外文标签即可，无需中文标签
+</button>
+<button class="choice" id="290_B" onclick="isTrue(this.id,True290)">
+<span class="choice">B. </span>
+必须有符合我国标准的规范中文标签
+</button>
+<button class="choice" id="290_C" onclick="isTrue(this.id,True290)">
+<span class="choice">C. </span>
+中文标签可以置于产品内包装中
+</button>
+<button class="choice" id="290_D" onclick="isTrue(this.id,True290)">
+<span class="choice">D. </span>
+原产国信息不属于必须标示内容
+</button>
+</div>
+</div>
+<div class="chapter" id="chapter3">问答题</div>
+<div class="topic">
+<div class="single_title">1. 食物中含有哪些营养素？食物营养素具有什么功能？</div>
+<div class="selection">
+<button class="but" id="btn_291" onclick="exhibit(this.id,'ans_291')">显示答案</button>
+<div class="choice" id="ans_291" style="display:none;">人体所需的营养素目前可概括为七大类，分别是：蛋白质、脂类、碳水化合物、维生素、矿物质、水、膳食纤维。
+主要功能：
+1. 供给能量：碳水化合物、脂肪、蛋白质在体内氧化分解提供能量。
+2. 构成机体组织：蛋白质、脂类、矿物质等是构成机体组织和细胞的重要成分。
+3. 调节生理功能：维生素、矿物质、蛋白质等作为酶、激素、抗体等的组成部分，调节新陈代谢、酸碱平衡、免疫功能等。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">2. 人体消化系统的组成情况如何？其消化道活动的特点有哪些？</div>
+<div class="selection">
+<button class="but" id="btn_292" onclick="exhibit(this.id,'ans_292')">显示答案</button>
+<div class="choice" id="ans_292" style="display:none;">消化系统由消化管和消化腺组成：
+消化管：口腔→咽→食管→胃→小肠（十二指肠、空肠、回肠）→大肠（盲肠、结肠、直肠）。
+消化腺：大消化腺（唾液腺、肝脏、胰腺）和小消化腺（胃腺、肠腺等）。
+消化道活动特点：兴奋性、伸展性、紧张性、节律性、敏感性。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">3. 唾液的作用？</div>
+<div class="selection">
+<button class="but" id="btn_293" onclick="exhibit(this.id,'ans_293')">显示答案</button>
+<div class="choice" id="ans_293" style="display:none;">1. 湿润与溶解食物，便于吞咽，刺激味觉。
+2. 清洁和保护口腔，含溶菌酶、免疫球蛋白，杀菌抗菌。
+3. 消化作用：含唾液淀粉酶，将淀粉分解为麦芽糖。
+4. 排泄功能：排出重金属、药物等。
+5. 其他：黏蛋白润滑食物、中和胃酸、帮助发音。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">4. 胃液的主要成分及在消化吸收过程中的作用有哪些？</div>
+<div class="selection">
+<button class="but" id="btn_294" onclick="exhibit(this.id,'ans_294')">显示答案</button>
+<div class="choice" id="ans_294" style="display:none;">1. 盐酸：激活胃蛋白酶原；使蛋白质变性；杀菌；促进胰液、胆汁分泌；利于铁和钙吸收。
+2. 胃蛋白酶原：被盐酸激活后分解蛋白质为月示、胨及少量多肽和氨基酸。
+3. 黏液：形成黏液-碳酸氢盐屏障，保护胃黏膜，润滑食物。
+4. 内因子：与维生素B12结合，促进其在回肠的吸收。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">5. 小肠内的消化酶有哪些？</div>
+<div class="selection">
+<button class="but" id="btn_295" onclick="exhibit(this.id,'ans_295')">显示答案</button>
+<div class="choice" id="ans_295" style="display:none;">胰液中的酶：胰淀粉酶、胰脂肪酶、胰蛋白酶和糜蛋白酶、羧基肽酶、核糖核酸酶、脱氧核糖核酸酶。
+小肠液和肠黏膜的酶：肠激酶、双糖酶（麦芽糖酶、蔗糖酶、乳糖酶）、肽酶（氨基肽酶、二肽酶）等。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">6. 胆汁在消化过程中有何作用？</div>
+<div class="selection">
+<button class="but" id="btn_296" onclick="exhibit(this.id,'ans_296')">显示答案</button>
+<div class="choice" id="ans_296" style="display:none;">1. 乳化脂肪：胆盐等将脂肪乳化成微滴，增加脂肪酶接触面积。
+2. 促进脂肪吸收：胆盐与脂肪酸等形成混合微胶粒，运送至小肠黏膜表面。
+3. 促进脂溶性维生素(A、D、E、K)的吸收。
+4. 其他：中和胃酸、利胆、促进胆固醇溶解。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">7. 胰液主要成分及作用有哪些？</div>
+<div class="selection">
+<button class="but" id="btn_297" onclick="exhibit(this.id,'ans_297')">显示答案</button>
+<div class="choice" id="ans_297" style="display:none;">1. 碳酸氢盐：中和胃酸，维持小肠弱碱性环境。
+2. 碳水化合物消化酶：胰淀粉酶。
+3. 脂肪消化酶：胰脂肪酶。
+4. 蛋白质消化酶：胰蛋白酶、糜蛋白酶、羧基肽酶。
+5. 核酸消化酶：核糖核酸酶、脱氧核糖核酸酶。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">8. 基础代谢的定义及其影响因素。</div>
+<div class="selection">
+<button class="but" id="btn_298" onclick="exhibit(this.id,'ans_298')">显示答案</button>
+<div class="choice" id="ans_298" style="display:none;">定义：人体在18℃~25℃环境中，空腹12小时、清醒安静状态下维持基本生命活动所需的最低能量消耗。
+影响因素：年龄、性别、身体组成、内分泌因素、气候和环境、营养状况、妊娠哺乳、睡眠等。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">9. 决定人体能量消耗的因素有哪些？</div>
+<div class="selection">
+<button class="but" id="btn_299" onclick="exhibit(this.id,'ans_299')">显示答案</button>
+<div class="choice" id="ans_299" style="display:none;">1. 基础代谢消耗（占总能耗60%~70%）
+2. 体力活动消耗（个体差异最大的可变因素）
+3. 食物的热效应（约占10%）
+4. 特殊人群的生长发育消耗（婴幼儿、孕妇、哺乳期女性）</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">10. 影响基础代谢率的因素有哪些？</div>
+<div class="selection">
+<button class="but" id="btn_300" onclick="exhibit(this.id,'ans_300')">显示答案</button>
+<div class="choice" id="ans_300" style="display:none;">年龄、性别、身体成分、内分泌因素（甲状腺激素等）、环境温度、营养状况、生理状态（妊娠、睡眠）、应激状态等。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">11. 如何测定或估算某一人体或人群的能量消耗量。</div>
+<div class="selection">
+<button class="but" id="btn_301" onclick="exhibit(this.id,'ans_301')">显示答案</button>
+<div class="choice" id="ans_301" style="display:none;">1. 直接测热法：测热室直接测量散发热量。
+2. 间接测热法：测定氧气消耗量和二氧化碳产生量。
+3. 膳食调查法：调查食物摄入量推算能量。
+4. 活动水平系数法：基础代谢率×活动系数。
+5. 心率监测法。
+6. 双标水法：服用同位素标记的水测定。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">12. 评价食物蛋白质营养价值为什么常用表观消化率？</div>
+<div class="selection">
+<button class="but" id="btn_302" onclick="exhibit(this.id,'ans_302')">显示答案</button>
+<div class="choice" id="ans_302" style="display:none;">1. 测定简单方便：不需要测定粪代谢氮。
+2. 结果更安全保守：表观消化率低于真消化率，避免高估蛋白质营养价值。
+3. 实用性更强：满足大部分评价需求。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">13. 简述必需氨基酸的定义和种类。</div>
+<div class="selection">
+<button class="but" id="btn_303" onclick="exhibit(this.id,'ans_303')">显示答案</button>
+<div class="choice" id="ans_303" style="display:none;">定义：人体自身不能合成或合成速度不能满足机体需要，必须从食物蛋白质中获取的氨基酸。
+成人8种：亮氨酸、异亮氨酸、缬氨酸、苯丙氨酸、赖氨酸、色氨酸、苏氨酸、蛋氨酸。
+婴幼儿9种：上述8种 + 组氨酸。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">14. 蛋白质有什么功能？</div>
+<div class="selection">
+<button class="but" id="btn_304" onclick="exhibit(this.id,'ans_304')">显示答案</button>
+<div class="choice" id="ans_304" style="display:none;">1. 构成和修复机体组织。
+2. 调节生理功能（酶、激素、抗体、运输蛋白）。
+3. 维持体液和酸碱平衡。
+4. 供给能量（次要功能，16.7kJ/g）。
+5. 其他：提供食品风味和功能特性。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">15. 蛋白质的消化吸收过程。</div>
+<div class="selection">
+<button class="but" id="btn_305" onclick="exhibit(this.id,'ans_305')">显示答案</button>
+<div class="choice" id="ans_305" style="display:none;">1. 口腔：咀嚼粉碎，无化学消化。
+2. 胃：盐酸变性蛋白质，胃蛋白酶初步消化。
+3. 小肠：胰蛋白酶、糜蛋白酶分解为多肽，肽酶分解为氨基酸。
+4. 吸收：氨基酸通过主动转运进入血液。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">16. 根据氨基酸的种类、数量及比例上的差异，蛋白质可分为哪几类？谷物、豆类、奶类和肉类各属于哪类蛋白质？</div>
+<div class="selection">
+<button class="but" id="btn_306" onclick="exhibit(this.id,'ans_306')">显示答案</button>
+<div class="choice" id="ans_306" style="display:none;">三类：完全蛋白质、半完全蛋白质、不完全蛋白质。
+肉类、奶类、蛋类→完全蛋白质。
+豆类→完全蛋白质（蛋氨酸为限制氨基酸）。
+谷物→半完全蛋白质（赖氨酸为第一限制氨基酸）。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">17. 什么是蛋白质的互补作用？举例说明在日常饮食中的应用。</div>
+<div class="selection">
+<button class="but" id="btn_307" onclick="exhibit(this.id,'ans_307')">显示答案</button>
+<div class="choice" id="ans_307" style="display:none;">定义：两种或以上食物蛋白质混合食用，必需氨基酸相互补充，提高生物价。
+应用：谷类搭配豆类（米饭+豆腐）、面食搭配豆制品（馒头+豆腐）、玉米小麦搭配大豆（杂面）、素食搭配（谷物+豆类+坚果）。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">18. 如何对蛋白质的营养价值进行评价？</div>
+<div class="selection">
+<button class="but" id="btn_308" onclick="exhibit(this.id,'ans_308')">显示答案</button>
+<div class="choice" id="ans_308" style="display:none;">1. 蛋白质含量。
+2. 蛋白质消化率（表观消化率、真消化率）。
+3. 蛋白质利用率：生物价(BV)、蛋白质净利用率(NPU)、蛋白质功效比值(PER)。
+4. 氨基酸评分(AAS)及PDCAAS。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">19. 何谓第一限制氨基酸？氨基酸评分？它们之间有何联系？</div>
+<div class="selection">
+<button class="but" id="btn_309" onclick="exhibit(this.id,'ans_309')">显示答案</button>
+<div class="choice" id="ans_309" style="display:none;">第一限制氨基酸：食物蛋白质中含量最低、限制营养价值最强的必需氨基酸。
+氨基酸评分：以参考蛋白质为标准，计算每种必需氨基酸的比值，最低分即氨基酸评分。
+联系：第一限制氨基酸决定氨基酸评分，评分最低的氨基酸就是第一限制氨基酸。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">20. 膳食中蛋白质供给量不足或过量对人体健康有何不利的影响？</div>
+<div class="selection">
+<button class="but" id="btn_310" onclick="exhibit(this.id,'ans_310')">显示答案</button>
+<div class="choice" id="ans_310" style="display:none;">不足：蛋白质-能量营养不良、生长发育迟缓、免疫功能下降、组织修复能力下降、贫血、水肿等。
+过量：增加肾脏负担、增加钙流失、增加心血管疾病风险、可能导致肥胖和某些癌症风险增加。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">21. 油和脂有什么不同？在饮食中为什么提倡摄入植物油。</div>
+<div class="selection">
+<button class="but" id="btn_311" onclick="exhibit(this.id,'ans_311')">显示答案</button>
+<div class="choice" id="ans_311" style="display:none;">区别：常温下油为液态（不饱和脂肪酸多），脂为固态（饱和脂肪酸多）；来源不同。
+提倡植物油原因：富含必需脂肪酸、不饱和脂肪酸含量高（降低心血管疾病风险）、含维生素E、不含胆固醇。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">22. 脂肪有什么功能？</div>
+<div class="selection">
+<button class="but" id="btn_312" onclick="exhibit(this.id,'ans_312')">显示答案</button>
+<div class="choice" id="ans_312" style="display:none;">1. 供给能量（37.7kJ/g）。
+2. 构成机体组织（细胞膜、神经组织）。
+3. 提供必需脂肪酸。
+4. 促进脂溶性维生素吸收。
+5. 保护机体、保温。
+6. 增加饱腹感、改善风味。</div>
+</div>
+</div>
+<div class="topic">
+<div class="single_title">23. 何谓必需脂肪酸？包括哪些种脂肪酸？有什么生理功能？</div>
+<div class="selection">
+<button class="but" id="btn_313" onclick="exhibit(this.id,'ans_313')">显示答案</button>
+<div class="choice" id="ans_313" style="display:none;">定义：人体不可缺少而自身不能合成、必须由食物供给的脂肪酸。
+包括：亚油酸和α-亚麻酸。
+生理功能：合成前列腺素等生物活性物质的前体、维持细胞膜功能、调节血脂等。</div>
+</div>
+</div>
+</body>
+</html>
